@@ -59,6 +59,69 @@ The dataset (`data/test_dataset_v2.json`) contains 450 simulated clinical instan
 
 Each message was independently annotated by five licensed pharmacists. The gold standard was established by majority vote (≥3/5 agreement).
 
+### Data Schema
+
+Each record in `test_dataset_v2.json` contains the following fields:
+
+| Field | Type | Description |
+|:------|:-----|:------------|
+| `id` | string | Unique message identifier (e.g., "P001" for positive, "N001" for negative) |
+| `text` | string | Simulated clinical IM message in Chinese |
+| `is_adr` | boolean | Whether the message describes an ADR event |
+| `drug_name` | string | Suspected drug name (empty if not applicable) |
+| `symptoms` | string | Reported symptoms (empty if not applicable) |
+| `patient_id` | string | Patient identifier mentioned in the message |
+| `difficulty` | string | Annotation difficulty: "easy", "medium", or "hard" |
+| `category` | string | Clinical scenario category |
+| `source` | string | Data origin (all "simulated") |
+
+### Examples
+
+**Easy — ADR positive** (clear drug–symptom co-occurrence):
+```json
+{
+  "id": "P001",
+  "text": "P2024001 头孢曲松钠后出现皮疹",
+  "is_adr": true,
+  "drug_name": "头孢曲松钠",
+  "symptoms": "皮疹",
+  "patient_id": "P2024001",
+  "difficulty": "easy",
+  "category": "标准ADR报告"
+}
+```
+> Translation: "P2024001 developed a rash after ceftriaxone sodium"
+
+**Hard — ADR positive** (vague description, no specific drug or symptom):
+```json
+{
+  "id": "P101",
+  "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+  "is_adr": true,
+  "drug_name": "",
+  "symptoms": "",
+  "patient_id": "",
+  "difficulty": "hard",
+  "category": "模糊描述—无具体药名症状"
+}
+```
+> Translation: "That patient said they felt unwell after taking medication, can't remember which drug exactly"
+
+**Medium — Negative** (drug name present but no ADR):
+```json
+{
+  "id": "N041",
+  "text": "P2027930的头孢曲松钠医嘱已经开了",
+  "is_adr": false,
+  "drug_name": "",
+  "symptoms": "",
+  "patient_id": "P2027930",
+  "difficulty": "medium",
+  "category": "医嘱通知—含药名非ADR"
+}
+```
+> Translation: "The ceftriaxone sodium order for P2027930 has been placed"
+
 ## Key Results
 
 | Pipeline | Precision | Recall | F1 |
