@@ -1,0 +1,1024 @@
+{
+  "hybrid_v2_full": {
+    "metrics": {
+      "detection": {
+        "overall": {
+          "precision": 0.9943,
+          "recall": 0.8325,
+          "f1": 0.9062,
+          "accuracy": 0.92,
+          "sensitivity": 0.8325,
+          "specificity": 0.9959,
+          "npv": 0.8727,
+          "mcc": 0.8475,
+          "tp": 174,
+          "fp": 1,
+          "tn": 240,
+          "fn": 35
+        },
+        "by_difficulty": {
+          "easy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 1.0,
+            "tp": 60,
+            "fp": 0,
+            "tn": 50,
+            "fn": 0
+          },
+          "hard": {
+            "precision": 0.9714,
+            "recall": 0.4928,
+            "f1": 0.6538,
+            "accuracy": 0.7943,
+            "sensitivity": 0.4928,
+            "specificity": 0.9906,
+            "npv": 0.75,
+            "mcc": 0.5905,
+            "tp": 34,
+            "fp": 1,
+            "tn": 105,
+            "fn": 35
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 1.0,
+            "tp": 80,
+            "fp": 0,
+            "tn": 85,
+            "fn": 0
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0.8392,
+          "recall": 0.8333,
+          "f1": 0.8362,
+          "exact_accuracy": 0.8264,
+          "gold_n": 144,
+          "pred_n": 143
+        },
+        "symptoms": {
+          "precision": 0.7598,
+          "recall": 0.6667,
+          "f1": 0.7102,
+          "exact_accuracy": 0.5637,
+          "gold_n": 204,
+          "pred_n": 179
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 0.9901,
+          "f1": 0.995,
+          "exact_accuracy": 0.9901,
+          "gold_n": 101,
+          "pred_n": 100
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0.8322,
+          "recall": 0.8264,
+          "f1": 0.8293,
+          "gold_n": 144,
+          "pred_n": 143
+        },
+        "symptoms": {
+          "precision": 0.6425,
+          "recall": 0.5637,
+          "f1": 0.6005,
+          "gold_n": 204,
+          "pred_n": 179
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 0.9901,
+          "f1": 0.995,
+          "gold_n": 101,
+          "pred_n": 100
+        }
+      },
+      "latency": {
+        "mean_ms": 1404.06,
+        "p50_ms": 1609.78,
+        "p95_ms": 2176.81,
+        "max_ms": 4633.86
+      },
+      "error_analysis": {
+        "false_positives": [
+          {
+            "id": "P150",
+            "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+            "difficulty": "hard",
+            "category": "替代方案讨论—非ADR"
+          }
+        ],
+        "false_negatives": [
+          {
+            "id": "P101",
+            "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+            "difficulty": "hard",
+            "category": "模糊描述—无具体药名症状"
+          },
+          {
+            "id": "P104",
+            "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+            "difficulty": "hard",
+            "category": "回溯性描述"
+          },
+          {
+            "id": "P107",
+            "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+            "difficulty": "hard",
+            "category": "检验异常+因果探询"
+          },
+          {
+            "id": "P109",
+            "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+            "difficulty": "hard",
+            "category": "批次质量疑问"
+          },
+          {
+            "id": "P111",
+            "text": "16床睡觉出了一身汗内衣都湿透了",
+            "difficulty": "hard",
+            "category": "症状描述无药物关联"
+          },
+          {
+            "id": "P114",
+            "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+            "difficulty": "hard",
+            "category": "多药混淆+因果不确定"
+          },
+          {
+            "id": "P116",
+            "text": "要观察一下 有几个患者反映打针后都有硬结",
+            "difficulty": "hard",
+            "category": "群体性反应"
+          },
+          {
+            "id": "P118",
+            "text": "输液速度调慢了之后好像不那么心慌了 是不是跟速度有关",
+            "difficulty": "hard",
+            "category": "速度相关—因果推理"
+          },
+          {
+            "id": "P120",
+            "text": "两种药间隔太近了可能有相互作用 病人出了荨麻疹",
+            "difficulty": "hard",
+            "category": "药物相互作用"
+          },
+          {
+            "id": "P121",
+            "text": "这个方案副作用太大了 病人受不了 能不能换",
+            "difficulty": "hard",
+            "category": "极度隐晦—无具体信息"
+          },
+          {
+            "id": "P122",
+            "text": "住院号2027021 挂水挂到一半说喉咙发紧呼吸不畅",
+            "difficulty": "hard",
+            "category": "口语化过敏描述"
+          },
+          {
+            "id": "P125",
+            "text": "这个新来的护士不知道 之前那批头孢有好几个过敏的",
+            "difficulty": "hard",
+            "category": "群体性+信息传递"
+          },
+          {
+            "id": "P129",
+            "text": "这个方案做了三个周期了 每次都会骨髓抑制 这次掉得更厉害",
+            "difficulty": "hard",
+            "category": "多次用药经验描述"
+          },
+          {
+            "id": "P131",
+            "text": "病人自己在外面买了什么保健品吃了全身起疹子",
+            "difficulty": "hard",
+            "category": "院外用药"
+          },
+          {
+            "id": "P134",
+            "text": "P2027324 她婆婆说小姑娘用了这个月经都乱了 家属意见很大",
+            "difficulty": "hard",
+            "category": "家属反馈+口语化"
+          },
+          {
+            "id": "P182",
+            "text": "22床最近听力好像下降了 最近一周一直在用什么药来着",
+            "difficulty": "hard",
+            "category": "耳毒性暗示+不确定"
+          },
+          {
+            "id": "P183",
+            "text": "那个试管婴儿的病人 促排到第8天说肚子胀得不行",
+            "difficulty": "hard",
+            "category": "辅助生殖OHSS暗示"
+          },
+          {
+            "id": "P184",
+            "text": "P2031309 查了肌酐升到380了 之前120正常的 要不要停那个药",
+            "difficulty": "hard",
+            "category": "检验恶化+停药建议"
+          },
+          {
+            "id": "P185",
+            "text": "小李你看一下 这个病人从开始吃那个靶向药就没好好吃饭",
+            "difficulty": "hard",
+            "category": "指代不清+消化道"
+          },
+          {
+            "id": "P190",
+            "text": "这个方案对肾脏影响太大了 尿量明显少了",
+            "difficulty": "hard",
+            "category": "器官毒性评价"
+          }
+        ],
+        "fp_count": 1,
+        "fn_count": 35
+      }
+    },
+    "config": {}
+  },
+  "hybrid_v2_no_fallback": {
+    "metrics": {
+      "detection": {
+        "overall": {
+          "precision": 0.9881,
+          "recall": 0.3971,
+          "f1": 0.5666,
+          "accuracy": 0.7178,
+          "sensitivity": 0.3971,
+          "specificity": 0.9959,
+          "npv": 0.6557,
+          "mcc": 0.503,
+          "tp": 83,
+          "fp": 1,
+          "tn": 240,
+          "fn": 126
+        },
+        "by_difficulty": {
+          "easy": {
+            "precision": 1.0,
+            "recall": 0.85,
+            "f1": 0.9189,
+            "accuracy": 0.9182,
+            "sensitivity": 0.85,
+            "specificity": 1.0,
+            "npv": 0.8475,
+            "mcc": 0.8487,
+            "tp": 51,
+            "fp": 0,
+            "tn": 50,
+            "fn": 9
+          },
+          "hard": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "accuracy": 0.6,
+            "sensitivity": 0.0,
+            "specificity": 0.9906,
+            "npv": 0.6034,
+            "mcc": -0.0612,
+            "tp": 0,
+            "fp": 1,
+            "tn": 105,
+            "fn": 69
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714,
+            "accuracy": 0.7091,
+            "sensitivity": 0.4,
+            "specificity": 1.0,
+            "npv": 0.6391,
+            "mcc": 0.5056,
+            "tp": 32,
+            "fp": 0,
+            "tn": 85,
+            "fn": 48
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0.9266,
+          "recall": 0.7014,
+          "f1": 0.7984,
+          "exact_accuracy": 0.6875,
+          "gold_n": 144,
+          "pred_n": 109
+        },
+        "symptoms": {
+          "precision": 0.8163,
+          "recall": 0.5882,
+          "f1": 0.6838,
+          "exact_accuracy": 0.4657,
+          "gold_n": 204,
+          "pred_n": 147
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 0.9901,
+          "f1": 0.995,
+          "exact_accuracy": 0.9901,
+          "gold_n": 101,
+          "pred_n": 100
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0.9083,
+          "recall": 0.6875,
+          "f1": 0.7826,
+          "gold_n": 144,
+          "pred_n": 109
+        },
+        "symptoms": {
+          "precision": 0.6463,
+          "recall": 0.4657,
+          "f1": 0.5413,
+          "gold_n": 204,
+          "pred_n": 147
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 0.9901,
+          "f1": 0.995,
+          "gold_n": 101,
+          "pred_n": 100
+        }
+      },
+      "latency": {
+        "mean_ms": 0.05,
+        "p50_ms": 0.05,
+        "p95_ms": 0.12,
+        "max_ms": 0.24
+      },
+      "error_analysis": {
+        "false_positives": [
+          {
+            "id": "P150",
+            "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+            "difficulty": "hard",
+            "category": "替代方案讨论—非ADR"
+          }
+        ],
+        "false_negatives": [
+          {
+            "id": "P052",
+            "text": "王某某 用MTX后吐得厉害",
+            "difficulty": "medium",
+            "category": "缩写+口语化"
+          },
+          {
+            "id": "P057",
+            "text": "凯纷止痛效果还行就是胃有点不舒服",
+            "difficulty": "medium",
+            "category": "商品名+隐晦表达"
+          },
+          {
+            "id": "P058",
+            "text": "瑞白打后p2025102白细胞倒是升了但有点骨痛",
+            "difficulty": "medium",
+            "category": "商品名+混合信息"
+          },
+          {
+            "id": "P059",
+            "text": "爱乐维吃了胃难受想吐，换个时间吃会好吗",
+            "difficulty": "medium",
+            "category": "商品名+问句形式"
+          },
+          {
+            "id": "P060",
+            "text": "那个芬悦宁黄体酮吃了之后老是犯困",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P063",
+            "text": "安列克打了后患者说肚子痛拉稀",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P066",
+            "text": "硝夫太尔栓塞了之后阴道有灼热感",
+            "difficulty": "medium",
+            "category": "错别字+妇科"
+          },
+          {
+            "id": "P067",
+            "text": "辛复宁用后外阴那里刺痛肿",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P068",
+            "text": "P2025405用了苦渗凝胶后说下面痒",
+            "difficulty": "medium",
+            "category": "错别字+口语化"
+          },
+          {
+            "id": "P069",
+            "text": "满月乐刚放两天就出血了",
+            "difficulty": "medium",
+            "category": "错别字+妇科"
+          },
+          {
+            "id": "P074",
+            "text": "P2025607用了氟比洛芬酯后不但没止痛反而胃更痛了",
+            "difficulty": "medium",
+            "category": "疗效+ADR"
+          },
+          {
+            "id": "P078",
+            "text": "P2025809，刚挂完阿奇，说心慌胸闷",
+            "difficulty": "medium",
+            "category": "缩写+口语化"
+          },
+          {
+            "id": "P079",
+            "text": "桂枝茯苓胶囊和归脾合剂一起吃的，胃难受拉肚子",
+            "difficulty": "medium",
+            "category": "多中成药联用"
+          },
+          {
+            "id": "P080",
+            "text": "奥欣酮吃了后上午一直想吐",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P085",
+            "text": "用了安尔碘消毒后皮肤那一块红了还痒",
+            "difficulty": "medium",
+            "category": "消毒剂反应"
+          },
+          {
+            "id": "P086",
+            "text": "沙棘籽油栓用后阴道灼热不舒服",
+            "difficulty": "medium",
+            "category": "外用药+口语化"
+          },
+          {
+            "id": "P088",
+            "text": "P2026112两天前开始用HMG 今天说下腹胀痛",
+            "difficulty": "medium",
+            "category": "缩写+时间信息"
+          },
+          {
+            "id": "P089",
+            "text": "复方木尼孜其吃了后大便不成形一天三四次",
+            "difficulty": "medium",
+            "category": "少见药+口语化"
+          },
+          {
+            "id": "P093",
+            "text": "曲安奈德益康唑乳膏涂了之后那块皮肤更红了",
+            "difficulty": "medium",
+            "category": "外用药+口语化"
+          },
+          {
+            "id": "P096",
+            "text": "复方黄柏洗液用了后外面肿了痛",
+            "difficulty": "medium",
+            "category": "中药外用+口语化"
+          }
+        ],
+        "fp_count": 1,
+        "fn_count": 126
+      }
+    },
+    "config": {
+      "disable_llm_fallback": true
+    }
+  },
+  "hybrid_v2_no_supplement": {
+    "metrics": {
+      "detection": {
+        "overall": {
+          "precision": 0.9943,
+          "recall": 0.8325,
+          "f1": 0.9062,
+          "accuracy": 0.92,
+          "sensitivity": 0.8325,
+          "specificity": 0.9959,
+          "npv": 0.8727,
+          "mcc": 0.8475,
+          "tp": 174,
+          "fp": 1,
+          "tn": 240,
+          "fn": 35
+        },
+        "by_difficulty": {
+          "easy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 1.0,
+            "tp": 60,
+            "fp": 0,
+            "tn": 50,
+            "fn": 0
+          },
+          "hard": {
+            "precision": 0.9714,
+            "recall": 0.4928,
+            "f1": 0.6538,
+            "accuracy": 0.7943,
+            "sensitivity": 0.4928,
+            "specificity": 0.9906,
+            "npv": 0.75,
+            "mcc": 0.5905,
+            "tp": 34,
+            "fp": 1,
+            "tn": 105,
+            "fn": 35
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 1.0,
+            "tp": 80,
+            "fp": 0,
+            "tn": 85,
+            "fn": 0
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0.8392,
+          "recall": 0.8333,
+          "f1": 0.8362,
+          "exact_accuracy": 0.8264,
+          "gold_n": 144,
+          "pred_n": 143
+        },
+        "symptoms": {
+          "precision": 0.7556,
+          "recall": 0.6667,
+          "f1": 0.7083,
+          "exact_accuracy": 0.5637,
+          "gold_n": 204,
+          "pred_n": 180
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_accuracy": 1.0,
+          "gold_n": 101,
+          "pred_n": 101
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0.8322,
+          "recall": 0.8264,
+          "f1": 0.8293,
+          "gold_n": 144,
+          "pred_n": 143
+        },
+        "symptoms": {
+          "precision": 0.6389,
+          "recall": 0.5637,
+          "f1": 0.599,
+          "gold_n": 204,
+          "pred_n": 180
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "gold_n": 101,
+          "pred_n": 101
+        }
+      },
+      "latency": {
+        "mean_ms": 1349.26,
+        "p50_ms": 1550.08,
+        "p95_ms": 2109.07,
+        "max_ms": 2683.04
+      },
+      "error_analysis": {
+        "false_positives": [
+          {
+            "id": "P150",
+            "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+            "difficulty": "hard",
+            "category": "替代方案讨论—非ADR"
+          }
+        ],
+        "false_negatives": [
+          {
+            "id": "P101",
+            "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+            "difficulty": "hard",
+            "category": "模糊描述—无具体药名症状"
+          },
+          {
+            "id": "P104",
+            "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+            "difficulty": "hard",
+            "category": "回溯性描述"
+          },
+          {
+            "id": "P107",
+            "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+            "difficulty": "hard",
+            "category": "检验异常+因果探询"
+          },
+          {
+            "id": "P109",
+            "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+            "difficulty": "hard",
+            "category": "批次质量疑问"
+          },
+          {
+            "id": "P111",
+            "text": "16床睡觉出了一身汗内衣都湿透了",
+            "difficulty": "hard",
+            "category": "症状描述无药物关联"
+          },
+          {
+            "id": "P114",
+            "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+            "difficulty": "hard",
+            "category": "多药混淆+因果不确定"
+          },
+          {
+            "id": "P116",
+            "text": "要观察一下 有几个患者反映打针后都有硬结",
+            "difficulty": "hard",
+            "category": "群体性反应"
+          },
+          {
+            "id": "P118",
+            "text": "输液速度调慢了之后好像不那么心慌了 是不是跟速度有关",
+            "difficulty": "hard",
+            "category": "速度相关—因果推理"
+          },
+          {
+            "id": "P120",
+            "text": "两种药间隔太近了可能有相互作用 病人出了荨麻疹",
+            "difficulty": "hard",
+            "category": "药物相互作用"
+          },
+          {
+            "id": "P121",
+            "text": "这个方案副作用太大了 病人受不了 能不能换",
+            "difficulty": "hard",
+            "category": "极度隐晦—无具体信息"
+          },
+          {
+            "id": "P125",
+            "text": "这个新来的护士不知道 之前那批头孢有好几个过敏的",
+            "difficulty": "hard",
+            "category": "群体性+信息传递"
+          },
+          {
+            "id": "P129",
+            "text": "这个方案做了三个周期了 每次都会骨髓抑制 这次掉得更厉害",
+            "difficulty": "hard",
+            "category": "多次用药经验描述"
+          },
+          {
+            "id": "P131",
+            "text": "病人自己在外面买了什么保健品吃了全身起疹子",
+            "difficulty": "hard",
+            "category": "院外用药"
+          },
+          {
+            "id": "P134",
+            "text": "P2027324 她婆婆说小姑娘用了这个月经都乱了 家属意见很大",
+            "difficulty": "hard",
+            "category": "家属反馈+口语化"
+          },
+          {
+            "id": "P182",
+            "text": "22床最近听力好像下降了 最近一周一直在用什么药来着",
+            "difficulty": "hard",
+            "category": "耳毒性暗示+不确定"
+          },
+          {
+            "id": "P183",
+            "text": "那个试管婴儿的病人 促排到第8天说肚子胀得不行",
+            "difficulty": "hard",
+            "category": "辅助生殖OHSS暗示"
+          },
+          {
+            "id": "P184",
+            "text": "P2031309 查了肌酐升到380了 之前120正常的 要不要停那个药",
+            "difficulty": "hard",
+            "category": "检验恶化+停药建议"
+          },
+          {
+            "id": "P185",
+            "text": "小李你看一下 这个病人从开始吃那个靶向药就没好好吃饭",
+            "difficulty": "hard",
+            "category": "指代不清+消化道"
+          },
+          {
+            "id": "P190",
+            "text": "这个方案对肾脏影响太大了 尿量明显少了",
+            "difficulty": "hard",
+            "category": "器官毒性评价"
+          },
+          {
+            "id": "P192",
+            "text": "那个吃中药调理的孕妇 今天来说牙龈出血鼻子也出血",
+            "difficulty": "hard",
+            "category": "中药ADR+出血"
+          }
+        ],
+        "fp_count": 1,
+        "fn_count": 35
+      }
+    },
+    "config": {
+      "disable_llm_supplement": true
+    }
+  },
+  "hybrid_v2_narrow_rules": {
+    "metrics": {
+      "detection": {
+        "overall": {
+          "precision": 0.9943,
+          "recall": 0.8325,
+          "f1": 0.9062,
+          "accuracy": 0.92,
+          "sensitivity": 0.8325,
+          "specificity": 0.9959,
+          "npv": 0.8727,
+          "mcc": 0.8475,
+          "tp": 174,
+          "fp": 1,
+          "tn": 240,
+          "fn": 35
+        },
+        "by_difficulty": {
+          "easy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 1.0,
+            "tp": 60,
+            "fp": 0,
+            "tn": 50,
+            "fn": 0
+          },
+          "hard": {
+            "precision": 0.9714,
+            "recall": 0.4928,
+            "f1": 0.6538,
+            "accuracy": 0.7943,
+            "sensitivity": 0.4928,
+            "specificity": 0.9906,
+            "npv": 0.75,
+            "mcc": 0.5905,
+            "tp": 34,
+            "fp": 1,
+            "tn": 105,
+            "fn": 35
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 1.0,
+            "tp": 80,
+            "fp": 0,
+            "tn": 85,
+            "fn": 0
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0.8462,
+          "recall": 0.8403,
+          "f1": 0.8432,
+          "exact_accuracy": 0.8333,
+          "gold_n": 144,
+          "pred_n": 143
+        },
+        "symptoms": {
+          "precision": 0.7485,
+          "recall": 0.6275,
+          "f1": 0.6827,
+          "exact_accuracy": 0.5245,
+          "gold_n": 204,
+          "pred_n": 171
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 0.9505,
+          "f1": 0.9746,
+          "exact_accuracy": 0.9505,
+          "gold_n": 101,
+          "pred_n": 96
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0.8392,
+          "recall": 0.8333,
+          "f1": 0.8362,
+          "gold_n": 144,
+          "pred_n": 143
+        },
+        "symptoms": {
+          "precision": 0.6257,
+          "recall": 0.5245,
+          "f1": 0.5707,
+          "gold_n": 204,
+          "pred_n": 171
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 0.9505,
+          "f1": 0.9746,
+          "gold_n": 101,
+          "pred_n": 96
+        }
+      },
+      "latency": {
+        "mean_ms": 1360.48,
+        "p50_ms": 1558.63,
+        "p95_ms": 2110.74,
+        "max_ms": 2645.82
+      },
+      "error_analysis": {
+        "false_positives": [
+          {
+            "id": "P150",
+            "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+            "difficulty": "hard",
+            "category": "替代方案讨论—非ADR"
+          }
+        ],
+        "false_negatives": [
+          {
+            "id": "P101",
+            "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+            "difficulty": "hard",
+            "category": "模糊描述—无具体药名症状"
+          },
+          {
+            "id": "P104",
+            "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+            "difficulty": "hard",
+            "category": "回溯性描述"
+          },
+          {
+            "id": "P107",
+            "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+            "difficulty": "hard",
+            "category": "检验异常+因果探询"
+          },
+          {
+            "id": "P109",
+            "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+            "difficulty": "hard",
+            "category": "批次质量疑问"
+          },
+          {
+            "id": "P111",
+            "text": "16床睡觉出了一身汗内衣都湿透了",
+            "difficulty": "hard",
+            "category": "症状描述无药物关联"
+          },
+          {
+            "id": "P114",
+            "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+            "difficulty": "hard",
+            "category": "多药混淆+因果不确定"
+          },
+          {
+            "id": "P116",
+            "text": "要观察一下 有几个患者反映打针后都有硬结",
+            "difficulty": "hard",
+            "category": "群体性反应"
+          },
+          {
+            "id": "P118",
+            "text": "输液速度调慢了之后好像不那么心慌了 是不是跟速度有关",
+            "difficulty": "hard",
+            "category": "速度相关—因果推理"
+          },
+          {
+            "id": "P120",
+            "text": "两种药间隔太近了可能有相互作用 病人出了荨麻疹",
+            "difficulty": "hard",
+            "category": "药物相互作用"
+          },
+          {
+            "id": "P121",
+            "text": "这个方案副作用太大了 病人受不了 能不能换",
+            "difficulty": "hard",
+            "category": "极度隐晦—无具体信息"
+          },
+          {
+            "id": "P125",
+            "text": "这个新来的护士不知道 之前那批头孢有好几个过敏的",
+            "difficulty": "hard",
+            "category": "群体性+信息传递"
+          },
+          {
+            "id": "P129",
+            "text": "这个方案做了三个周期了 每次都会骨髓抑制 这次掉得更厉害",
+            "difficulty": "hard",
+            "category": "多次用药经验描述"
+          },
+          {
+            "id": "P131",
+            "text": "病人自己在外面买了什么保健品吃了全身起疹子",
+            "difficulty": "hard",
+            "category": "院外用药"
+          },
+          {
+            "id": "P134",
+            "text": "P2027324 她婆婆说小姑娘用了这个月经都乱了 家属意见很大",
+            "difficulty": "hard",
+            "category": "家属反馈+口语化"
+          },
+          {
+            "id": "P182",
+            "text": "22床最近听力好像下降了 最近一周一直在用什么药来着",
+            "difficulty": "hard",
+            "category": "耳毒性暗示+不确定"
+          },
+          {
+            "id": "P183",
+            "text": "那个试管婴儿的病人 促排到第8天说肚子胀得不行",
+            "difficulty": "hard",
+            "category": "辅助生殖OHSS暗示"
+          },
+          {
+            "id": "P184",
+            "text": "P2031309 查了肌酐升到380了 之前120正常的 要不要停那个药",
+            "difficulty": "hard",
+            "category": "检验恶化+停药建议"
+          },
+          {
+            "id": "P185",
+            "text": "小李你看一下 这个病人从开始吃那个靶向药就没好好吃饭",
+            "difficulty": "hard",
+            "category": "指代不清+消化道"
+          },
+          {
+            "id": "P190",
+            "text": "这个方案对肾脏影响太大了 尿量明显少了",
+            "difficulty": "hard",
+            "category": "器官毒性评价"
+          },
+          {
+            "id": "P192",
+            "text": "那个吃中药调理的孕妇 今天来说牙龈出血鼻子也出血",
+            "difficulty": "hard",
+            "category": "中药ADR+出血"
+          }
+        ],
+        "fp_count": 1,
+        "fn_count": 35
+      }
+    },
+    "config": {
+      "use_narrow_rules": true
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "field_count": {
+    "total": 76,
+    "by_source": {
+      "system_config": 6,
+      "msg_parse": 15,
+      "default": 6,
+      "manual": 20,
+      "auto_derive": 7,
+      "his_query": 22
+    }
+  },
+  "automation_tiers": {
+    "tier1_auto": 34,
+    "tier2_his": 22,
+    "tier3_manual": 20,
+    "tier1_pct": 0.4474,
+    "tier2_pct": 0.2895,
+    "tier3_pct": 0.2632
+  },
+  "case_studies": [
+    {
+      "id": "P001",
+      "text": "P2024001 头孢曲松钠后出现皮疹",
+      "difficulty": "easy",
+      "category": "标准ADR报告",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "头孢曲松钠",
+          "symptoms": "皮疹",
+          "patient_id": "P2024001"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P002",
+      "text": "P2024102 甲氨蝶呤化疗后恶心呕吐严重",
+      "difficulty": "easy",
+      "category": "化疗ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "甲氨蝶呤",
+          "symptoms": "恶心、呕吐",
+          "patient_id": "P2024102"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P003",
+      "text": "P2024203 阿奇霉素输液后腹泻",
+      "difficulty": "easy",
+      "category": "抗感染ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "阿奇霉素",
+          "symptoms": "腹泻",
+          "patient_id": "P2024203"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P004",
+      "text": "P2024304 紫杉醇脂质体后骨髓抑制，白细胞减少",
+      "difficulty": "easy",
+      "category": "化疗严重ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "紫杉醇脂质体",
+          "symptoms": "骨髓抑制、白细胞减少",
+          "patient_id": "P2024304"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P005",
+      "text": "P2024405 地屈孕酮后头晕头痛",
+      "difficulty": "easy",
+      "category": "妇科用药ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "地屈孕酮",
+          "symptoms": "头晕、头痛",
+          "patient_id": "P2024405"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P006",
+      "text": "P2024506 依诺肝素钠注射后硬结",
+      "difficulty": "easy",
+      "category": "注射部位反应",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "依诺肝素钠",
+          "symptoms": "硬结",
+          "patient_id": "P2024506"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P007",
+      "text": "P2024607 奥硝唑后胃痛胃部不适",
+      "difficulty": "easy",
+      "category": "消化道ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "奥硝唑",
+          "symptoms": "胃痛、胃部不适",
+          "patient_id": "P2024607"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P008",
+      "text": "P2024708 GnRH-a治疗后潮热盗汗",
+      "difficulty": "easy",
+      "category": "激素类ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "GnRH-a",
+          "symptoms": "潮热、盗汗",
+          "patient_id": "P2024708"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P011",
+      "text": "P2025011 氟比洛芬酯止痛后胃部不适恶心",
+      "difficulty": "easy",
+      "category": "镇痛药ADR",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "氟比洛芬酯",
+          "symptoms": "胃部不适、恶心",
+          "patient_id": "P2025011"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    },
+    {
+      "id": "P013",
+      "text": "P2025213 头孢呋辛后过敏皮疹瘙痒",
+      "difficulty": "easy",
+      "category": "过敏反应",
+      "pipeline_stages": {
+        "detection": {
+          "method": "rules",
+          "result": "ADR detected"
+        },
+        "extraction": {
+          "drug_name": "头孢呋辛",
+          "symptoms": "过敏、皮疹、瘙痒",
+          "patient_id": "P2025213"
+        },
+        "chps_mapping": {
+          "auto_filled": 51,
+          "his_fillable": 22,
+          "manual_required": 20,
+          "total_fields": 76
+        }
+      }
+    }
+  ],
+  "latency": {
+    "detection_rules": {
+      "mean_ms": 0.06,
+      "desc": "规则检测（正则匹配）"
+    },
+    "detection_llm": {
+      "mean_ms": 850,
+      "desc": "LLM检测（本地7B）"
+    },
+    "extraction_rules": {
+      "mean_ms": 0.15,
+      "desc": "规则抽取（正则解析）"
+    },
+    "extraction_llm": {
+      "mean_ms": 1200,
+      "desc": "LLM抽取（本地7B）"
+    },
+    "chps_mapping": {
+      "mean_ms": 0.5,
+      "desc": "CHPS字段映射"
+    },
+    "his_query": {
+      "mean_ms": 50,
+      "desc": "HIS接口查询（模拟）"
+    },
+    "total_rules": {
+      "mean_ms": 0.71,
+      "desc": "纯规则端到端"
+    },
+    "total_hybrid_v2": {
+      "mean_ms": 450,
+      "desc": "Hybrid-v2端到端（均摊）"
+    }
+  },
+  "completeness_gold": {
+    "n_detected": 209,
+    "n_total_adr": 209
+  },
+  "completeness_predicted": {
+    "n_detected": 174,
+    "n_total_adr": 209
+  }
+}

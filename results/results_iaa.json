@@ -1,0 +1,61 @@
+{
+  "overall": {
+    "label": "Overall",
+    "n_items": 450,
+    "n_raters": 5,
+    "fleiss_kappa": 0.7187,
+    "agreement_rate": 0.6756,
+    "vote_distribution": {
+      "0/5": 154,
+      "1/5": 72,
+      "2/5": 10,
+      "3/5": 14,
+      "4/5": 50,
+      "5/5": 150
+    }
+  },
+  "easy": {
+    "label": "Easy",
+    "n_items": 110,
+    "n_raters": 5,
+    "fleiss_kappa": 0.8416,
+    "agreement_rate": 0.8091,
+    "vote_distribution": {
+      "0/5": 37,
+      "1/5": 12,
+      "2/5": 1,
+      "4/5": 8,
+      "5/5": 52
+    }
+  },
+  "medium": {
+    "label": "Medium",
+    "n_items": 165,
+    "n_raters": 5,
+    "fleiss_kappa": 0.8229,
+    "agreement_rate": 0.7939,
+    "vote_distribution": {
+      "0/5": 66,
+      "1/5": 17,
+      "2/5": 2,
+      "3/5": 3,
+      "4/5": 12,
+      "5/5": 65
+    }
+  },
+  "hard": {
+    "label": "Hard",
+    "n_items": 175,
+    "n_raters": 5,
+    "fleiss_kappa": 0.5333,
+    "agreement_rate": 0.48,
+    "vote_distribution": {
+      "0/5": 51,
+      "1/5": 43,
+      "2/5": 7,
+      "3/5": 11,
+      "4/5": 30,
+      "5/5": 33
+    }
+  }
+}

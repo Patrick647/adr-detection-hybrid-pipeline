@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Qwen2.5-3B-local",
+    "model": "qwen2.5:3b",
+    "base_url": "http://localhost:11434",
+    "api_key": "ollama",
+    "deployment": "local-ollama",
+    "params": "3B",
+    "json_mode": true,
+    "timeout": 120
+  },
+  {
+    "name": "Qwen2.5-7B-local",
+    "model": "qwen2.5:7b",
+    "base_url": "http://localhost:11434",
+    "api_key": "ollama",
+    "deployment": "local-ollama",
+    "params": "7B",
+    "json_mode": true,
+    "timeout": 120
+  },
+  {
+    "name": "Qwen2.5-14B-local",
+    "model": "qwen2.5:14b",
+    "base_url": "http://localhost:11434",
+    "api_key": "ollama",
+    "deployment": "local-ollama",
+    "params": "14B",
+    "json_mode": true,
+    "timeout": 120
+  },
+  {
+    "name": "Qwen2.5-72B-cloud",
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "base_url": "https://api.siliconflow.cn",
+    "api_key": "sk-dkcbjvvufcmzfxpvfgvnxybecwidxgnpnajznlflwvjwpcvo",
+    "deployment": "siliconflow-cloud",
+    "params": "72B",
+    "json_mode": true,
+    "timeout": 60
+  },
+  {
+    "name": "DeepSeek-V3-cloud",
+    "model": "deepseek-ai/DeepSeek-V3",
+    "base_url": "https://api.siliconflow.cn",
+    "api_key": "sk-dkcbjvvufcmzfxpvfgvnxybecwidxgnpnajznlflwvjwpcvo",
+    "deployment": "siliconflow-cloud",
+    "params": "671B-MoE",
+    "json_mode": true,
+    "timeout": 60
+  },
+  {
+    "name": "GLM4-9B-cloud",
+    "model": "THUDM/glm-4-9b-chat",
+    "base_url": "https://api.siliconflow.cn",
+    "api_key": "sk-dkcbjvvufcmzfxpvfgvnxybecwidxgnpnajznlflwvjwpcvo",
+    "deployment": "siliconflow-cloud",
+    "params": "9B",
+    "json_mode": true,
+    "timeout": 60
+  },
+  {
+    "name": "InternLM2.5-7B-cloud",
+    "model": "internlm/internlm2_5-7b-chat",
+    "base_url": "https://api.siliconflow.cn",
+    "api_key": "sk-dkcbjvvufcmzfxpvfgvnxybecwidxgnpnajznlflwvjwpcvo",
+    "deployment": "siliconflow-cloud",
+    "params": "7B",
+    "json_mode": true,
+    "timeout": 60
+  }
+]

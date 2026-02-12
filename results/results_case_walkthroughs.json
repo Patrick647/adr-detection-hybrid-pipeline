@@ -1,0 +1,142 @@
+{
+  "cases": [
+    {
+      "case_type": "Easy TP — Rules快速通路",
+      "id": "P001",
+      "text": "P2024001 头孢曲松钠后出现皮疹",
+      "difficulty": "easy",
+      "gold": {
+        "drug_name": "头孢曲松钠",
+        "symptoms": "皮疹",
+        "patient_id": "P2024001"
+      },
+      "pipeline_trace": [
+        {
+          "step": 1,
+          "module": "ADRDetector.is_adr_related()",
+          "result": "PASS",
+          "detail": "匹配药品+症状关键词"
+        },
+        {
+          "step": 2,
+          "module": "Rules: has_drug ∧ has_symptom",
+          "result": "TRUE",
+          "detail": "drug=头孢曲松, symptoms=皮疹"
+        },
+        {
+          "step": 3,
+          "module": "Regex Extract → MessageParser",
+          "result": "完成",
+          "detail": "drug=头孢曲松, patient_id=2024001"
+        },
+        {
+          "step": 4,
+          "module": "LLM supplement",
+          "result": "跳过",
+          "detail": "规则已完成全部抽取，无需LLM"
+        }
+      ],
+      "latency_ms": 0.77,
+      "outcome": "TP (正确检测+抽取，全流程<1ms)"
+    },
+    {
+      "case_type": "Medium TP — Hybrid-v2 LLM补充通路",
+      "id": "P052",
+      "text": "王某某 用MTX后吐得厉害",
+      "difficulty": "medium",
+      "gold": {
+        "drug_name": "甲氨蝶呤",
+        "symptoms": "呕吐",
+        "patient_id": ""
+      },
+      "pipeline_trace": [
+        {
+          "step": 1,
+          "module": "ADRDetector.is_adr_related()",
+          "result": "PASS/FAIL",
+          "detail": "广义过滤器结果"
+        },
+        {
+          "step": 2,
+          "module": "Rules: has_drug ∧ has_symptom",
+          "result": "FALSE",
+          "detail": "商品名/口语化表达未命中关键词表"
+        },
+        {
+          "step": 3,
+          "module": "LLM Fallback Classification",
+          "result": "is_adr=TRUE",
+          "detail": "LLM识别: drug=MTX, symptoms=呕吐"
+        },
+        {
+          "step": 4,
+          "module": "LLM Extract",
+          "result": "完成",
+          "detail": "patient_id="
+        }
+      ],
+      "latency_ms": 1843.68,
+      "outcome": "TP (规则失败→LLM兜底成功，展现Hybrid-v2优势)"
+    },
+    {
+      "case_type": "Hard FN — 管线失败分析",
+      "id": "P101",
+      "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+      "difficulty": "hard",
+      "gold": {
+        "drug_name": "",
+        "symptoms": "",
+        "patient_id": ""
+      },
+      "pipeline_trace": [
+        {
+          "step": 1,
+          "module": "ADRDetector.is_adr_related()",
+          "result": "FAIL",
+          "detail": "缺少明确药品/症状关键词"
+        },
+        {
+          "step": 2,
+          "module": "LLM Classification (fallback)",
+          "result": "is_adr=FALSE",
+          "detail": "LLM判断为非ADR事件"
+        },
+        {
+          "step": 3,
+          "module": "失败原因分析",
+          "result": "类别: implicit_indirect",
+          "detail": "间接/转述报告，非直接观察，信息经他人传递导致关键信息缺失"
+        }
+      ],
+      "error_category": "implicit_indirect",
+      "outcome": "FN (隐含性ADR描述，implicit_indirect类型，当前方法学局限)"
+    },
+    {
+      "case_type": "Hard FP — 误报分析",
+      "id": "P150",
+      "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+      "difficulty": "hard",
+      "gold": {
+        "is_adr": false,
+        "category": "替代方案讨论—非ADR"
+      },
+      "pipeline_trace": [
+        {
+          "step": 1,
+          "module": "ADRDetector/LLM Classification",
+          "result": "is_adr=TRUE (误判)",
+          "detail": "LLM错误输出: drug=紫杉醇, symptoms=过敏"
+        },
+        {
+          "step": 2,
+          "module": "误报原因分析",
+          "result": "类别: alternative_discussion",
+          "detail": "消息讨论替代治疗方案，提及药品过敏史但非当前ADR事件"
+        }
+      ],
+      "error_category": "alternative_discussion",
+      "outcome": "FP (alternative_discussion：含药品/症状关键词但非ADR事件)"
+    }
+  ],
+  "n_cases": 4
+}

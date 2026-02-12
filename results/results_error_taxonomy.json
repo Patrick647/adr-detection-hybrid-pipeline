@@ -1,0 +1,1436 @@
+{
+  "errors": {
+    "rules": {
+      "mode": "rules",
+      "fn_total": 126,
+      "fp_total": 1,
+      "fn_by_category": {
+        "brand_abbrev": {
+          "count": 30,
+          "examples": [
+            {
+              "id": "P052",
+              "text": "王某某 用MTX后吐得厉害",
+              "difficulty": "medium",
+              "gold_category": "缩写+口语化"
+            },
+            {
+              "id": "P057",
+              "text": "凯纷止痛效果还行就是胃有点不舒服",
+              "difficulty": "medium",
+              "gold_category": "商品名+隐晦表达"
+            },
+            {
+              "id": "P058",
+              "text": "瑞白打后p2025102白细胞倒是升了但有点骨痛",
+              "difficulty": "medium",
+              "gold_category": "商品名+混合信息"
+            }
+          ]
+        },
+        "causal_uncertain": {
+          "count": 11,
+          "examples": [
+            {
+              "id": "P107",
+              "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+              "difficulty": "hard",
+              "gold_category": "检验异常+因果探询"
+            },
+            {
+              "id": "P109",
+              "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+              "difficulty": "hard",
+              "gold_category": "批次质量疑问"
+            },
+            {
+              "id": "P114",
+              "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+              "difficulty": "hard",
+              "gold_category": "多药混淆+因果不确定"
+            }
+          ]
+        },
+        "colloquial": {
+          "count": 18,
+          "examples": [
+            {
+              "id": "P079",
+              "text": "桂枝茯苓胶囊和归脾合剂一起吃的，胃难受拉肚子",
+              "difficulty": "medium",
+              "gold_category": "多中成药联用"
+            },
+            {
+              "id": "P093",
+              "text": "曲安奈德益康唑乳膏涂了之后那块皮肤更红了",
+              "difficulty": "medium",
+              "gold_category": "外用药+口语化"
+            },
+            {
+              "id": "P108",
+              "text": "P2026718 她说用了那个药后下面干涩不舒服 之前没这样",
+              "difficulty": "hard",
+              "gold_category": "指代不明确+口语化"
+            }
+          ]
+        },
+        "implicit_context": {
+          "count": 5,
+          "examples": [
+            {
+              "id": "P103",
+              "text": "化疗完了回去吃不下饭瘦了好几斤",
+              "difficulty": "hard",
+              "gold_category": "隐含化疗—无具体药名"
+            },
+            {
+              "id": "P105",
+              "text": "P2026617输完液胳膊肿了一大块还疼",
+              "difficulty": "hard",
+              "gold_category": "只有患者ID无药名"
+            },
+            {
+              "id": "P106",
+              "text": "那个激素治疗的患者脸变圆了胖了不少还长毛",
+              "difficulty": "hard",
+              "gold_category": "库欣综合征样描述—无具体药名"
+            }
+          ]
+        },
+        "implicit_indirect": {
+          "count": 4,
+          "examples": [
+            {
+              "id": "P101",
+              "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+              "difficulty": "hard",
+              "gold_category": "模糊描述—无具体药名症状"
+            },
+            {
+              "id": "P116",
+              "text": "要观察一下 有几个患者反映打针后都有硬结",
+              "difficulty": "hard",
+              "gold_category": "群体性反应"
+            },
+            {
+              "id": "P130",
+              "text": "氨基酸输液输了一半 病人说嘴唇发麻手指也麻",
+              "difficulty": "hard",
+              "gold_category": "营养液+神经症状"
+            }
+          ]
+        },
+        "implicit_lab_only": {
+          "count": 5,
+          "examples": [
+            {
+              "id": "P188",
+              "text": "P2031410 第二个周期第5天 谷丙转氨酶飙到450 先停化疗",
+              "difficulty": "hard",
+              "gold_category": "检验异常+化疗停药"
+            },
+            {
+              "id": "P191",
+              "text": "P2031511 开始免疫治疗后甲功出问题了 TSH飙高",
+              "difficulty": "hard",
+              "gold_category": "免疫治疗+内分泌毒性"
+            },
+            {
+              "id": "P210",
+              "text": "谁帮我查一下 8床从什么时候开始血小板下降的 跟用药时间对得上不",
+              "difficulty": "hard",
+              "gold_category": "时序分析请求"
+            }
+          ]
+        },
+        "implicit_other": {
+          "count": 25,
+          "examples": [
+            {
+              "id": "P102",
+              "text": "C5病区有个病人用完药后觉得浑身没劲站不住",
+              "difficulty": "hard",
+              "gold_category": "隐晦描述—无药名"
+            },
+            {
+              "id": "P111",
+              "text": "16床睡觉出了一身汗内衣都湿透了",
+              "difficulty": "hard",
+              "gold_category": "症状描述无药物关联"
+            },
+            {
+              "id": "P112",
+              "text": "P2026819吃了药后嘴巴里有金属味还头疼",
+              "difficulty": "hard",
+              "gold_category": "罕见症状描述"
+            }
+          ]
+        },
+        "implicit_temporal": {
+          "count": 2,
+          "examples": [
+            {
+              "id": "P104",
+              "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+              "difficulty": "hard",
+              "gold_category": "回溯性描述"
+            },
+            {
+              "id": "P133",
+              "text": "换药后这些症状就没了 之前用的那个应该要报",
+              "difficulty": "hard",
+              "gold_category": "换药去激发阳性"
+            }
+          ]
+        },
+        "keyword_miss": {
+          "count": 18,
+          "examples": [
+            {
+              "id": "P074",
+              "text": "P2025607用了氟比洛芬酯后不但没止痛反而胃更痛了",
+              "difficulty": "medium",
+              "gold_category": "疗效+ADR"
+            },
+            {
+              "id": "P085",
+              "text": "用了安尔碘消毒后皮肤那一块红了还痒",
+              "difficulty": "medium",
+              "gold_category": "消毒剂反应"
+            },
+            {
+              "id": "P086",
+              "text": "沙棘籽油栓用后阴道灼热不舒服",
+              "difficulty": "medium",
+              "gold_category": "外用药+口语化"
+            }
+          ]
+        },
+        "multi_drug": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P194",
+              "text": "住院都半个月了 每天吃那么多药 现在满嘴溃疡",
+              "difficulty": "hard",
+              "gold_category": "多药+时间累积"
+            }
+          ]
+        },
+        "typo": {
+          "count": 7,
+          "examples": [
+            {
+              "id": "P066",
+              "text": "硝夫太尔栓塞了之后阴道有灼热感",
+              "difficulty": "medium",
+              "gold_category": "错别字+妇科"
+            },
+            {
+              "id": "P068",
+              "text": "P2025405用了苦渗凝胶后说下面痒",
+              "difficulty": "medium",
+              "gold_category": "错别字+口语化"
+            },
+            {
+              "id": "P069",
+              "text": "满月乐刚放两天就出血了",
+              "difficulty": "medium",
+              "gold_category": "错别字+妇科"
+            }
+          ]
+        }
+      },
+      "fp_by_category": {
+        "alternative_discussion": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P150",
+              "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+              "difficulty": "hard",
+              "gold_category": "替代方案讨论—非ADR"
+            }
+          ]
+        }
+      }
+    },
+    "llm": {
+      "mode": "llm",
+      "fn_total": 37,
+      "fp_total": 1,
+      "fn_by_category": {
+        "brand_abbrev": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P090",
+              "text": "P2026213她血脂异常了 一直在吃达芙通和叶酸",
+              "difficulty": "medium",
+              "gold_category": "检验异常+多药品"
+            }
+          ]
+        },
+        "causal_uncertain": {
+          "count": 7,
+          "examples": [
+            {
+              "id": "P107",
+              "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+              "difficulty": "hard",
+              "gold_category": "检验异常+因果探询"
+            },
+            {
+              "id": "P109",
+              "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+              "difficulty": "hard",
+              "gold_category": "批次质量疑问"
+            },
+            {
+              "id": "P114",
+              "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+              "difficulty": "hard",
+              "gold_category": "多药混淆+因果不确定"
+            }
+          ]
+        },
+        "colloquial": {
+          "count": 10,
+          "examples": [
+            {
+              "id": "P118",
+              "text": "输液速度调慢了之后好像不那么心慌了 是不是跟速度有关",
+              "difficulty": "hard",
+              "gold_category": "速度相关—因果推理"
+            },
+            {
+              "id": "P121",
+              "text": "这个方案副作用太大了 病人受不了 能不能换",
+              "difficulty": "hard",
+              "gold_category": "极度隐晦—无具体信息"
+            },
+            {
+              "id": "P182",
+              "text": "22床最近听力好像下降了 最近一周一直在用什么药来着",
+              "difficulty": "hard",
+              "gold_category": "耳毒性暗示+不确定"
+            }
+          ]
+        },
+        "implicit_context": {
+          "count": 2,
+          "examples": [
+            {
+              "id": "P129",
+              "text": "这个方案做了三个周期了 每次都会骨髓抑制 这次掉得更厉害",
+              "difficulty": "hard",
+              "gold_category": "多次用药经验描述"
+            },
+            {
+              "id": "P190",
+              "text": "这个方案对肾脏影响太大了 尿量明显少了",
+              "difficulty": "hard",
+              "gold_category": "器官毒性评价"
+            }
+          ]
+        },
+        "implicit_indirect": {
+          "count": 3,
+          "examples": [
+            {
+              "id": "P101",
+              "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+              "difficulty": "hard",
+              "gold_category": "模糊描述—无具体药名症状"
+            },
+            {
+              "id": "P116",
+              "text": "要观察一下 有几个患者反映打针后都有硬结",
+              "difficulty": "hard",
+              "gold_category": "群体性反应"
+            },
+            {
+              "id": "P204",
+              "text": "这个病人说自从开始治疗后做噩梦 睡觉很不踏实",
+              "difficulty": "hard",
+              "gold_category": "精神神经ADR"
+            }
+          ]
+        },
+        "implicit_lab_only": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P210",
+              "text": "谁帮我查一下 8床从什么时候开始血小板下降的 跟用药时间对得上不",
+              "difficulty": "hard",
+              "gold_category": "时序分析请求"
+            }
+          ]
+        },
+        "implicit_other": {
+          "count": 10,
+          "examples": [
+            {
+              "id": "P111",
+              "text": "16床睡觉出了一身汗内衣都湿透了",
+              "difficulty": "hard",
+              "gold_category": "症状描述无药物关联"
+            },
+            {
+              "id": "P131",
+              "text": "病人自己在外面买了什么保健品吃了全身起疹子",
+              "difficulty": "hard",
+              "gold_category": "院外用药"
+            },
+            {
+              "id": "P134",
+              "text": "P2027324 她婆婆说小姑娘用了这个月经都乱了 家属意见很大",
+              "difficulty": "hard",
+              "gold_category": "家属反馈+口语化"
+            }
+          ]
+        },
+        "implicit_temporal": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P104",
+              "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+              "difficulty": "hard",
+              "gold_category": "回溯性描述"
+            }
+          ]
+        },
+        "keyword_miss": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P125",
+              "text": "这个新来的护士不知道 之前那批头孢有好几个过敏的",
+              "difficulty": "hard",
+              "gold_category": "群体性+信息传递"
+            }
+          ]
+        },
+        "multi_drug": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P194",
+              "text": "住院都半个月了 每天吃那么多药 现在满嘴溃疡",
+              "difficulty": "hard",
+              "gold_category": "多药+时间累积"
+            }
+          ]
+        }
+      },
+      "fp_by_category": {
+        "alternative_discussion": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P150",
+              "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+              "difficulty": "hard",
+              "gold_category": "替代方案讨论—非ADR"
+            }
+          ]
+        }
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "fn_total": 102,
+      "fp_total": 5,
+      "fn_by_category": {
+        "brand_abbrev": {
+          "count": 22,
+          "examples": [
+            {
+              "id": "P057",
+              "text": "凯纷止痛效果还行就是胃有点不舒服",
+              "difficulty": "medium",
+              "gold_category": "商品名+隐晦表达"
+            },
+            {
+              "id": "P059",
+              "text": "爱乐维吃了胃难受想吐，换个时间吃会好吗",
+              "difficulty": "medium",
+              "gold_category": "商品名+问句形式"
+            },
+            {
+              "id": "P078",
+              "text": "P2025809，刚挂完阿奇，说心慌胸闷",
+              "difficulty": "medium",
+              "gold_category": "缩写+口语化"
+            }
+          ]
+        },
+        "causal_uncertain": {
+          "count": 11,
+          "examples": [
+            {
+              "id": "P107",
+              "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+              "difficulty": "hard",
+              "gold_category": "检验异常+因果探询"
+            },
+            {
+              "id": "P109",
+              "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+              "difficulty": "hard",
+              "gold_category": "批次质量疑问"
+            },
+            {
+              "id": "P114",
+              "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+              "difficulty": "hard",
+              "gold_category": "多药混淆+因果不确定"
+            }
+          ]
+        },
+        "colloquial": {
+          "count": 16,
+          "examples": [
+            {
+              "id": "P079",
+              "text": "桂枝茯苓胶囊和归脾合剂一起吃的，胃难受拉肚子",
+              "difficulty": "medium",
+              "gold_category": "多中成药联用"
+            },
+            {
+              "id": "P108",
+              "text": "P2026718 她说用了那个药后下面干涩不舒服 之前没这样",
+              "difficulty": "hard",
+              "gold_category": "指代不明确+口语化"
+            },
+            {
+              "id": "P118",
+              "text": "输液速度调慢了之后好像不那么心慌了 是不是跟速度有关",
+              "difficulty": "hard",
+              "gold_category": "速度相关—因果推理"
+            }
+          ]
+        },
+        "implicit_context": {
+          "count": 5,
+          "examples": [
+            {
+              "id": "P103",
+              "text": "化疗完了回去吃不下饭瘦了好几斤",
+              "difficulty": "hard",
+              "gold_category": "隐含化疗—无具体药名"
+            },
+            {
+              "id": "P105",
+              "text": "P2026617输完液胳膊肿了一大块还疼",
+              "difficulty": "hard",
+              "gold_category": "只有患者ID无药名"
+            },
+            {
+              "id": "P106",
+              "text": "那个激素治疗的患者脸变圆了胖了不少还长毛",
+              "difficulty": "hard",
+              "gold_category": "库欣综合征样描述—无具体药名"
+            }
+          ]
+        },
+        "implicit_indirect": {
+          "count": 4,
+          "examples": [
+            {
+              "id": "P101",
+              "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+              "difficulty": "hard",
+              "gold_category": "模糊描述—无具体药名症状"
+            },
+            {
+              "id": "P116",
+              "text": "要观察一下 有几个患者反映打针后都有硬结",
+              "difficulty": "hard",
+              "gold_category": "群体性反应"
+            },
+            {
+              "id": "P130",
+              "text": "氨基酸输液输了一半 病人说嘴唇发麻手指也麻",
+              "difficulty": "hard",
+              "gold_category": "营养液+神经症状"
+            }
+          ]
+        },
+        "implicit_lab_only": {
+          "count": 4,
+          "examples": [
+            {
+              "id": "P188",
+              "text": "P2031410 第二个周期第5天 谷丙转氨酶飙到450 先停化疗",
+              "difficulty": "hard",
+              "gold_category": "检验异常+化疗停药"
+            },
+            {
+              "id": "P191",
+              "text": "P2031511 开始免疫治疗后甲功出问题了 TSH飙高",
+              "difficulty": "hard",
+              "gold_category": "免疫治疗+内分泌毒性"
+            },
+            {
+              "id": "P210",
+              "text": "谁帮我查一下 8床从什么时候开始血小板下降的 跟用药时间对得上不",
+              "difficulty": "hard",
+              "gold_category": "时序分析请求"
+            }
+          ]
+        },
+        "implicit_other": {
+          "count": 23,
+          "examples": [
+            {
+              "id": "P102",
+              "text": "C5病区有个病人用完药后觉得浑身没劲站不住",
+              "difficulty": "hard",
+              "gold_category": "隐晦描述—无药名"
+            },
+            {
+              "id": "P111",
+              "text": "16床睡觉出了一身汗内衣都湿透了",
+              "difficulty": "hard",
+              "gold_category": "症状描述无药物关联"
+            },
+            {
+              "id": "P112",
+              "text": "P2026819吃了药后嘴巴里有金属味还头疼",
+              "difficulty": "hard",
+              "gold_category": "罕见症状描述"
+            }
+          ]
+        },
+        "implicit_temporal": {
+          "count": 2,
+          "examples": [
+            {
+              "id": "P104",
+              "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+              "difficulty": "hard",
+              "gold_category": "回溯性描述"
+            },
+            {
+              "id": "P133",
+              "text": "换药后这些症状就没了 之前用的那个应该要报",
+              "difficulty": "hard",
+              "gold_category": "换药去激发阳性"
+            }
+          ]
+        },
+        "keyword_miss": {
+          "count": 10,
+          "examples": [
+            {
+              "id": "P113",
+              "text": "这个病人之前用过头孢没事 这次换了个批号就过敏了",
+              "difficulty": "hard",
+              "gold_category": "药品简称+批号对比"
+            },
+            {
+              "id": "P125",
+              "text": "这个新来的护士不知道 之前那批头孢有好几个过敏的",
+              "difficulty": "hard",
+              "gold_category": "群体性+信息传递"
+            },
+            {
+              "id": "P175",
+              "text": "阿帕替尼吃了后血压升到160/100 头痛",
+              "difficulty": "medium",
+              "gold_category": "靶向药+高血压"
+            }
+          ]
+        },
+        "multi_drug": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P194",
+              "text": "住院都半个月了 每天吃那么多药 现在满嘴溃疡",
+              "difficulty": "hard",
+              "gold_category": "多药+时间累积"
+            }
+          ]
+        },
+        "typo": {
+          "count": 4,
+          "examples": [
+            {
+              "id": "P069",
+              "text": "满月乐刚放两天就出血了",
+              "difficulty": "medium",
+              "gold_category": "错别字+妇科"
+            },
+            {
+              "id": "P171",
+              "text": "甲硝锉吃了后嘴里金属味 恶心想吐",
+              "difficulty": "medium",
+              "gold_category": "错别字+特征性ADR"
+            },
+            {
+              "id": "P174",
+              "text": "P2031006 卡培它滨吃了手脱皮 手掌都红了",
+              "difficulty": "medium",
+              "gold_category": "错别字+特征性ADR"
+            }
+          ]
+        }
+      },
+      "fp_by_category": {
+        "alternative_discussion": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P150",
+              "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+              "difficulty": "hard",
+              "gold_category": "替代方案讨论—非ADR"
+            }
+          ]
+        },
+        "disease_vs_drug": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "N103",
+              "text": "肿瘤患者本身就会恶心 不一定是化疗引起的",
+              "difficulty": "hard",
+              "gold_category": "疾病vs药物鉴别"
+            }
+          ]
+        },
+        "preventive_warning": {
+          "count": 2,
+          "examples": [
+            {
+              "id": "P136",
+              "text": "P2027425 第一次化疗结束 需要密切观察骨髓抑制风险",
+              "difficulty": "hard",
+              "gold_category": "预防性提醒—非ADR"
+            },
+            {
+              "id": "N081",
+              "text": "P2029142 今天化疗顺利完成 观察6小时后如无异常可回病房",
+              "difficulty": "medium",
+              "gold_category": "化疗完成—非ADR"
+            }
+          ]
+        },
+        "symptom_word_nonADR": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "N179",
+              "text": "P2033026 腹痛加重 影像提示肠梗阻 跟化疗无关 外科会诊",
+              "difficulty": "hard",
+              "gold_category": "并发症—含症状非ADR"
+            }
+          ]
+        }
+      }
+    },
+    "hybrid_v2": {
+      "mode": "hybrid_v2",
+      "fn_total": 35,
+      "fp_total": 1,
+      "fn_by_category": {
+        "causal_uncertain": {
+          "count": 7,
+          "examples": [
+            {
+              "id": "P107",
+              "text": "你看看这个检验报告 肝功不太好 跟用药有没有关系",
+              "difficulty": "hard",
+              "gold_category": "检验异常+因果探询"
+            },
+            {
+              "id": "P109",
+              "text": "最近几个病人用了同一批药都出现胃肠道反应 是不是药的问题",
+              "difficulty": "hard",
+              "gold_category": "批次质量疑问"
+            },
+            {
+              "id": "P114",
+              "text": "产后出血用了好多药 现在说心慌气短 到底是哪个药引起的",
+              "difficulty": "hard",
+              "gold_category": "多药混淆+因果不确定"
+            }
+          ]
+        },
+        "colloquial": {
+          "count": 9,
+          "examples": [
+            {
+              "id": "P118",
+              "text": "输液速度调慢了之后好像不那么心慌了 是不是跟速度有关",
+              "difficulty": "hard",
+              "gold_category": "速度相关—因果推理"
+            },
+            {
+              "id": "P121",
+              "text": "这个方案副作用太大了 病人受不了 能不能换",
+              "difficulty": "hard",
+              "gold_category": "极度隐晦—无具体信息"
+            },
+            {
+              "id": "P182",
+              "text": "22床最近听力好像下降了 最近一周一直在用什么药来着",
+              "difficulty": "hard",
+              "gold_category": "耳毒性暗示+不确定"
+            }
+          ]
+        },
+        "implicit_context": {
+          "count": 2,
+          "examples": [
+            {
+              "id": "P129",
+              "text": "这个方案做了三个周期了 每次都会骨髓抑制 这次掉得更厉害",
+              "difficulty": "hard",
+              "gold_category": "多次用药经验描述"
+            },
+            {
+              "id": "P190",
+              "text": "这个方案对肾脏影响太大了 尿量明显少了",
+              "difficulty": "hard",
+              "gold_category": "器官毒性评价"
+            }
+          ]
+        },
+        "implicit_indirect": {
+          "count": 3,
+          "examples": [
+            {
+              "id": "P101",
+              "text": "那个患者自己说吃药后不舒服 具体什么药不记得了",
+              "difficulty": "hard",
+              "gold_category": "模糊描述—无具体药名症状"
+            },
+            {
+              "id": "P116",
+              "text": "要观察一下 有几个患者反映打针后都有硬结",
+              "difficulty": "hard",
+              "gold_category": "群体性反应"
+            },
+            {
+              "id": "P204",
+              "text": "这个病人说自从开始治疗后做噩梦 睡觉很不踏实",
+              "difficulty": "hard",
+              "gold_category": "精神神经ADR"
+            }
+          ]
+        },
+        "implicit_lab_only": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P210",
+              "text": "谁帮我查一下 8床从什么时候开始血小板下降的 跟用药时间对得上不",
+              "difficulty": "hard",
+              "gold_category": "时序分析请求"
+            }
+          ]
+        },
+        "implicit_other": {
+          "count": 10,
+          "examples": [
+            {
+              "id": "P111",
+              "text": "16床睡觉出了一身汗内衣都湿透了",
+              "difficulty": "hard",
+              "gold_category": "症状描述无药物关联"
+            },
+            {
+              "id": "P131",
+              "text": "病人自己在外面买了什么保健品吃了全身起疹子",
+              "difficulty": "hard",
+              "gold_category": "院外用药"
+            },
+            {
+              "id": "P134",
+              "text": "P2027324 她婆婆说小姑娘用了这个月经都乱了 家属意见很大",
+              "difficulty": "hard",
+              "gold_category": "家属反馈+口语化"
+            }
+          ]
+        },
+        "implicit_temporal": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P104",
+              "text": "上次那个吃了保胎药后脸上冒痘的病人今天复查了",
+              "difficulty": "hard",
+              "gold_category": "回溯性描述"
+            }
+          ]
+        },
+        "keyword_miss": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P125",
+              "text": "这个新来的护士不知道 之前那批头孢有好几个过敏的",
+              "difficulty": "hard",
+              "gold_category": "群体性+信息传递"
+            }
+          ]
+        },
+        "multi_drug": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P194",
+              "text": "住院都半个月了 每天吃那么多药 现在满嘴溃疡",
+              "difficulty": "hard",
+              "gold_category": "多药+时间累积"
+            }
+          ]
+        }
+      },
+      "fp_by_category": {
+        "alternative_discussion": {
+          "count": 1,
+          "examples": [
+            {
+              "id": "P150",
+              "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+              "difficulty": "hard",
+              "gold_category": "替代方案讨论—非ADR"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "trends": {
+    "rules": {
+      "fn_by_difficulty": {
+        "medium": 48,
+        "hard": 69,
+        "easy": 9
+      },
+      "fn_by_length": {
+        "short (<20)": 36,
+        "medium (20-50)": 90
+      },
+      "fn_by_drug_category": {
+        "缩写+口语化": 2,
+        "商品名+隐晦表达": 1,
+        "商品名+混合信息": 1,
+        "商品名+问句形式": 1,
+        "商品名+口语化": 4,
+        "缩写+时间信息": 1,
+        "化疗方案缩写+检验值": 1,
+        "多药+检验异常": 1,
+        "商品名+多症状": 2,
+        "商品名+注射反应": 2,
+        "商品名+靶向药": 1,
+        "商品名+血压": 1,
+        "商品名+靶向药心脏毒性": 1,
+        "商品名+预期反应": 1,
+        "多商品名联用": 1,
+        "缩写+特征性ADR": 1,
+        "商品名+他汀肌毒性": 1,
+        "缩写+化疗": 1,
+        "商品名+化疗": 1,
+        "商品名+抗胆碱": 1,
+        "商品名+输注反应": 1,
+        "方案缩写+多症状": 1,
+        "商品名+辅助生殖": 1,
+        "商品名+化疗皮肤": 1,
+        "检验异常+因果探询": 1,
+        "批次质量疑问": 1,
+        "多药混淆+因果不确定": 1,
+        "ADR界定模糊": 1,
+        "药物相互作用": 1,
+        "药物+预期效应问句": 1,
+        "因果探询+时序线索": 1,
+        "护士转述+时间推断": 1,
+        "@提及+是否上报": 1,
+        "鉴别诊断型": 1,
+        "检验+肾毒性怀疑": 1,
+        "多中成药联用": 1,
+        "外用药+口语化": 2,
+        "指代不明确+口语化": 1,
+        "速度相关—因果推理": 1,
+        "极度隐晦—无具体信息": 1,
+        "@提及+化疗": 1,
+        "停药改善—因果推断": 1,
+        "口语化+消化道": 1,
+        "耳毒性暗示+不确定": 1,
+        "检验恶化+停药建议": 1,
+        "会诊结论+间接": 1,
+        "长期用药+内分泌": 1,
+        "给药途径相关": 1,
+        "检验异常+因果疑问": 1,
+        "剂型指代+皮肤": 1,
+        "家属投诉+儿童": 1,
+        "反复激发阳性": 1,
+        "跌倒风险+口语": 1,
+        "隐含化疗—无具体药名": 1,
+        "只有患者ID无药名": 1,
+        "库欣综合征样描述—无具体药名": 1,
+        "多次用药经验描述": 1,
+        "器官毒性评价": 1,
+        "模糊描述—无具体药名症状": 1,
+        "群体性反应": 1,
+        "营养液+神经症状": 1,
+        "精神神经ADR": 1,
+        "检验异常+化疗停药": 1,
+        "免疫治疗+内分泌毒性": 1,
+        "时序分析请求": 1,
+        "化疗ADR": 2,
+        "抗菌药ADR": 1,
+        "隐晦描述—无药名": 1,
+        "症状描述无药物关联": 1,
+        "罕见症状描述": 1,
+        "既往用药史对比": 1,
+        "皮试矛盾+ADR": 1,
+        "口语化过敏描述": 1,
+        "数值异常—无药名": 1,
+        "剂型指代—无药名": 1,
+        "转归+是否上报讨论": 1,
+        "院外用药": 1,
+        "家属反馈+口语化": 1,
+        "辅助生殖OHSS暗示": 1,
+        "指代不清+消化道": 1,
+        "院外自行加药": 1,
+        "经验咨询—间接ADR": 1,
+        "中药ADR+出血": 1,
+        "回忆性描述": 1,
+        "罕见神经ADR": 1,
+        "群体性+专业术语": 1,
+        "家属主诉+口语化": 1,
+        "治疗矛盾+加重": 1,
+        "免疫抑制+感染": 1,
+        "院外外用药": 1,
+        "保健品+心脏": 1,
+        "转科信息+肝损": 1,
+        "回溯性描述": 1,
+        "换药去激发阳性": 1,
+        "疗效+ADR": 1,
+        "消毒剂反应": 1,
+        "少见药+口语化": 1,
+        "中药外用+口语化": 1,
+        "药品简称+批号对比": 1,
+        "群体性+信息传递": 1,
+        "中成药+少见ADR": 1,
+        "靶向药+高血压": 1,
+        "药物+电解质紊乱": 1,
+        "内分泌药ADR": 2,
+        "抗感染ADR": 1,
+        "NSAIDs ADR": 1,
+        "化疗神经毒性": 1,
+        "抗真菌药ADR": 1,
+        "抗癫痫药ADR": 1,
+        "多药+时间累积": 1,
+        "错别字+妇科": 2,
+        "错别字+口语化": 1,
+        "错别字+化疗": 1,
+        "错别字+特征性ADR": 2,
+        "错别字+靶向药": 1
+      },
+      "fn_by_error_cat_x_difficulty": {
+        "brand_abbrev": {
+          "medium": 28,
+          "hard": 2
+        },
+        "causal_uncertain": {
+          "hard": 10,
+          "medium": 1
+        },
+        "colloquial": {
+          "medium": 3,
+          "hard": 15
+        },
+        "implicit_context": {
+          "hard": 5
+        },
+        "implicit_indirect": {
+          "hard": 4
+        },
+        "implicit_lab_only": {
+          "hard": 3,
+          "easy": 2
+        },
+        "implicit_other": {
+          "hard": 25
+        },
+        "implicit_temporal": {
+          "hard": 2
+        },
+        "keyword_miss": {
+          "medium": 9,
+          "hard": 2,
+          "easy": 7
+        },
+        "multi_drug": {
+          "hard": 1
+        },
+        "typo": {
+          "medium": 7
+        }
+      }
+    },
+    "llm": {
+      "fn_by_difficulty": {
+        "medium": 1,
+        "hard": 36
+      },
+      "fn_by_length": {
+        "medium (20-50)": 35,
+        "short (<20)": 2
+      },
+      "fn_by_drug_category": {
+        "检验异常+多药品": 1,
+        "检验异常+因果探询": 1,
+        "批次质量疑问": 1,
+        "多药混淆+因果不确定": 1,
+        "药物相互作用": 1,
+        "@提及+是否上报": 1,
+        "鉴别诊断型": 1,
+        "检验+肾毒性怀疑": 1,
+        "速度相关—因果推理": 1,
+        "极度隐晦—无具体信息": 1,
+        "耳毒性暗示+不确定": 1,
+        "检验恶化+停药建议": 1,
+        "会诊结论+间接": 1,
+        "长期用药+内分泌": 1,
+        "给药途径相关": 1,
+        "检验异常+因果疑问": 1,
+        "剂型指代+皮肤": 1,
+        "家属投诉+儿童": 1,
+        "多次用药经验描述": 1,
+        "器官毒性评价": 1,
+        "模糊描述—无具体药名症状": 1,
+        "群体性反应": 1,
+        "精神神经ADR": 1,
+        "时序分析请求": 1,
+        "症状描述无药物关联": 1,
+        "院外用药": 1,
+        "家属反馈+口语化": 1,
+        "辅助生殖OHSS暗示": 1,
+        "指代不清+消化道": 1,
+        "中药ADR+出血": 1,
+        "家属主诉+口语化": 1,
+        "免疫抑制+感染": 1,
+        "院外外用药": 1,
+        "保健品+心脏": 1,
+        "回溯性描述": 1,
+        "群体性+信息传递": 1,
+        "多药+时间累积": 1
+      },
+      "fn_by_error_cat_x_difficulty": {
+        "brand_abbrev": {
+          "medium": 1
+        },
+        "causal_uncertain": {
+          "hard": 7
+        },
+        "colloquial": {
+          "hard": 10
+        },
+        "implicit_context": {
+          "hard": 2
+        },
+        "implicit_indirect": {
+          "hard": 3
+        },
+        "implicit_lab_only": {
+          "hard": 1
+        },
+        "implicit_other": {
+          "hard": 10
+        },
+        "implicit_temporal": {
+          "hard": 1
+        },
+        "keyword_miss": {
+          "hard": 1
+        },
+        "multi_drug": {
+          "hard": 1
+        }
+      }
+    },
+    "hybrid": {
+      "fn_by_difficulty": {
+        "medium": 30,
+        "hard": 66,
+        "easy": 6
+      },
+      "fn_by_length": {
+        "short (<20)": 23,
+        "medium (20-50)": 79
+      },
+      "fn_by_drug_category": {
+        "商品名+隐晦表达": 1,
+        "商品名+问句形式": 1,
+        "缩写+口语化": 1,
+        "商品名+口语化": 1,
+        "缩写+时间信息": 1,
+        "化疗方案缩写+检验值": 1,
+        "多药+检验异常": 1,
+        "商品名+多症状": 2,
+        "商品名+注射反应": 2,
+        "商品名+靶向药": 1,
+        "商品名+血压": 1,
+        "商品名+靶向药心脏毒性": 1,
+        "商品名+预期反应": 1,
+        "多商品名联用": 1,
+        "缩写+特征性ADR": 1,
+        "商品名+他汀肌毒性": 1,
+        "缩写+化疗": 1,
+        "商品名+抗胆碱": 1,
+        "商品名+输注反应": 1,
+        "商品名+辅助生殖": 1,
+        "检验异常+因果探询": 1,
+        "批次质量疑问": 1,
+        "多药混淆+因果不确定": 1,
+        "ADR界定模糊": 1,
+        "药物相互作用": 1,
+        "药物+预期效应问句": 1,
+        "因果探询+时序线索": 1,
+        "护士转述+时间推断": 1,
+        "@提及+是否上报": 1,
+        "鉴别诊断型": 1,
+        "检验+肾毒性怀疑": 1,
+        "多中成药联用": 1,
+        "指代不明确+口语化": 1,
+        "速度相关—因果推理": 1,
+        "极度隐晦—无具体信息": 1,
+        "停药改善—因果推断": 1,
+        "口语化+消化道": 1,
+        "耳毒性暗示+不确定": 1,
+        "检验恶化+停药建议": 1,
+        "会诊结论+间接": 1,
+        "长期用药+内分泌": 1,
+        "给药途径相关": 1,
+        "检验异常+因果疑问": 1,
+        "剂型指代+皮肤": 1,
+        "家属投诉+儿童": 1,
+        "反复激发阳性": 1,
+        "跌倒风险+口语": 1,
+        "隐含化疗—无具体药名": 1,
+        "只有患者ID无药名": 1,
+        "库欣综合征样描述—无具体药名": 1,
+        "多次用药经验描述": 1,
+        "器官毒性评价": 1,
+        "模糊描述—无具体药名症状": 1,
+        "群体性反应": 1,
+        "营养液+神经症状": 1,
+        "精神神经ADR": 1,
+        "检验异常+化疗停药": 1,
+        "免疫治疗+内分泌毒性": 1,
+        "时序分析请求": 1,
+        "抗菌药ADR": 1,
+        "隐晦描述—无药名": 1,
+        "症状描述无药物关联": 1,
+        "罕见症状描述": 1,
+        "既往用药史对比": 1,
+        "皮试矛盾+ADR": 1,
+        "口语化过敏描述": 1,
+        "数值异常—无药名": 1,
+        "剂型指代—无药名": 1,
+        "转归+是否上报讨论": 1,
+        "院外用药": 1,
+        "家属反馈+口语化": 1,
+        "辅助生殖OHSS暗示": 1,
+        "指代不清+消化道": 1,
+        "院外自行加药": 1,
+        "经验咨询—间接ADR": 1,
+        "中药ADR+出血": 1,
+        "回忆性描述": 1,
+        "罕见神经ADR": 1,
+        "家属主诉+口语化": 1,
+        "治疗矛盾+加重": 1,
+        "院外外用药": 1,
+        "保健品+心脏": 1,
+        "转科信息+肝损": 1,
+        "回溯性描述": 1,
+        "换药去激发阳性": 1,
+        "药品简称+批号对比": 1,
+        "群体性+信息传递": 1,
+        "靶向药+高血压": 1,
+        "药物+电解质紊乱": 1,
+        "内分泌药ADR": 2,
+        "抗感染ADR": 1,
+        "NSAIDs ADR": 1,
+        "抗真菌药ADR": 1,
+        "抗癫痫药ADR": 1,
+        "多药+时间累积": 1,
+        "错别字+妇科": 1,
+        "错别字+特征性ADR": 2,
+        "错别字+靶向药": 1
+      },
+      "fn_by_error_cat_x_difficulty": {
+        "brand_abbrev": {
+          "medium": 20,
+          "hard": 2
+        },
+        "causal_uncertain": {
+          "hard": 10,
+          "medium": 1
+        },
+        "colloquial": {
+          "medium": 2,
+          "hard": 14
+        },
+        "implicit_context": {
+          "hard": 5
+        },
+        "implicit_indirect": {
+          "hard": 4
+        },
+        "implicit_lab_only": {
+          "hard": 3,
+          "easy": 1
+        },
+        "implicit_other": {
+          "hard": 23
+        },
+        "implicit_temporal": {
+          "hard": 2
+        },
+        "keyword_miss": {
+          "hard": 2,
+          "medium": 3,
+          "easy": 5
+        },
+        "multi_drug": {
+          "hard": 1
+        },
+        "typo": {
+          "medium": 4
+        }
+      }
+    },
+    "hybrid_v2": {
+      "fn_by_difficulty": {
+        "hard": 35
+      },
+      "fn_by_length": {
+        "medium (20-50)": 33,
+        "short (<20)": 2
+      },
+      "fn_by_drug_category": {
+        "检验异常+因果探询": 1,
+        "批次质量疑问": 1,
+        "多药混淆+因果不确定": 1,
+        "药物相互作用": 1,
+        "@提及+是否上报": 1,
+        "鉴别诊断型": 1,
+        "检验+肾毒性怀疑": 1,
+        "速度相关—因果推理": 1,
+        "极度隐晦—无具体信息": 1,
+        "耳毒性暗示+不确定": 1,
+        "检验恶化+停药建议": 1,
+        "会诊结论+间接": 1,
+        "长期用药+内分泌": 1,
+        "给药途径相关": 1,
+        "检验异常+因果疑问": 1,
+        "剂型指代+皮肤": 1,
+        "多次用药经验描述": 1,
+        "器官毒性评价": 1,
+        "模糊描述—无具体药名症状": 1,
+        "群体性反应": 1,
+        "精神神经ADR": 1,
+        "时序分析请求": 1,
+        "症状描述无药物关联": 1,
+        "院外用药": 1,
+        "家属反馈+口语化": 1,
+        "辅助生殖OHSS暗示": 1,
+        "指代不清+消化道": 1,
+        "中药ADR+出血": 1,
+        "家属主诉+口语化": 1,
+        "免疫抑制+感染": 1,
+        "院外外用药": 1,
+        "保健品+心脏": 1,
+        "回溯性描述": 1,
+        "群体性+信息传递": 1,
+        "多药+时间累积": 1
+      },
+      "fn_by_error_cat_x_difficulty": {
+        "causal_uncertain": {
+          "hard": 7
+        },
+        "colloquial": {
+          "hard": 9
+        },
+        "implicit_context": {
+          "hard": 2
+        },
+        "implicit_indirect": {
+          "hard": 3
+        },
+        "implicit_lab_only": {
+          "hard": 1
+        },
+        "implicit_other": {
+          "hard": 10
+        },
+        "implicit_temporal": {
+          "hard": 1
+        },
+        "keyword_miss": {
+          "hard": 1
+        },
+        "multi_drug": {
+          "hard": 1
+        }
+      }
+    }
+  },
+  "improvement_suggestions": [
+    {
+      "category": "implicit_other",
+      "count": 10,
+      "suggestion": "结合多轮对话历史和电子病历用药记录，提供更完整的语境"
+    },
+    {
+      "category": "colloquial",
+      "count": 9,
+      "suggestion": "增加口语化表达模式库，或使用LLM做口语→标准语的预处理"
+    },
+    {
+      "category": "causal_uncertain",
+      "count": 7,
+      "suggestion": "降低LLM对疑问句的保守度，标记为'疑似ADR'进入人工审核队列"
+    },
+    {
+      "category": "implicit_indirect",
+      "count": 3,
+      "suggestion": "降低LLM对间接报告的判断阈值，纳入'护士说/家属反映'等转述模式"
+    },
+    {
+      "category": "implicit_context",
+      "count": 2,
+      "suggestion": "使用RAG接入药品知识库，补充方案-药品-ADR的背景知识"
+    },
+    {
+      "category": "implicit_lab_only",
+      "count": 1,
+      "suggestion": "添加检验值异常触发规则（如'转氨酶升高'→肝损伤ADR候选），结合用药记录关联"
+    },
+    {
+      "category": "implicit_temporal",
+      "count": 1,
+      "suggestion": "引入对话上下文窗口，关联前序消息的用药信息"
+    },
+    {
+      "category": "keyword_miss",
+      "count": 1,
+      "suggestion": "扩充药品/症状同义词词典，加入罕见俗称"
+    },
+    {
+      "category": "multi_drug",
+      "count": 1,
+      "suggestion": "引入药物相互作用数据库，辅助多药联用场景的ADR归因"
+    }
+  ]
+}
