@@ -1,0 +1,137 @@
+{
+  "metrics": {
+    "hybrid_v2": {
+      "detection": {
+        "overall": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "accuracy": 1.0,
+          "sensitivity": 0,
+          "specificity": 1.0,
+          "npv": 1.0,
+          "mcc": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 674,
+          "fn": 0
+        },
+        "by_difficulty": {
+          "unknown": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "accuracy": 1.0,
+            "sensitivity": 0,
+            "specificity": 1.0,
+            "npv": 1.0,
+            "mcc": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 674,
+            "fn": 0
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "exact_accuracy": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "symptoms": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "exact_accuracy": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "patient_id": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "exact_accuracy": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "symptoms": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "patient_id": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        }
+      },
+      "latency": {
+        "mean_ms": 3417.26,
+        "p50_ms": 2732.56,
+        "p95_ms": 6568.03,
+        "max_ms": 60084.18
+      },
+      "error_analysis": {
+        "false_positives": [],
+        "false_negatives": [],
+        "fp_count": 0,
+        "fn_count": 0
+      }
+    }
+  },
+  "bootstrap": {
+    "hybrid_v2": {
+      "f1_ci": [
+        0,
+        0
+      ],
+      "precision_ci": [
+        0,
+        0
+      ],
+      "recall_ci": [
+        0,
+        0
+      ],
+      "difficulty_f1_ci": {
+        "unknown": [
+          0,
+          0
+        ]
+      },
+      "n_bootstrap": 1000
+    }
+  },
+  "mcnemar": {},
+  "effect_sizes": [],
+  "subgroup_analysis": {
+    "hybrid_v2": {}
+  },
+  "efficiency": {
+    "hybrid_v2": {
+      "total_messages": 674,
+      "rules_only_count": 0,
+      "llm_called_count": 674,
+      "rules_bypass_rate": 0.0,
+      "estimated_daily_llm_calls": 500,
+      "estimated_daily_rules_only": 0
+    }
+  }
+}

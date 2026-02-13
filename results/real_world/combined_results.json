@@ -1,0 +1,275 @@
+{
+  "metrics": {
+    "rules": {
+      "detection": {
+        "overall": {
+          "precision": 1.0,
+          "recall": 0.3943,
+          "f1": 0.5656,
+          "accuracy": 0.8539,
+          "sensitivity": 0.3943,
+          "specificity": 1.0,
+          "npv": 0.8386,
+          "mcc": 0.575,
+          "tp": 541,
+          "fp": 0,
+          "tn": 4317,
+          "fn": 831
+        },
+        "by_difficulty": {
+          "unknown": {
+            "precision": 1.0,
+            "recall": 0.3943,
+            "f1": 0.5656,
+            "accuracy": 0.8539,
+            "sensitivity": 0.3943,
+            "specificity": 1.0,
+            "npv": 0.8386,
+            "mcc": 0.575,
+            "tp": 541,
+            "fp": 0,
+            "tn": 4317,
+            "fn": 831
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "exact_accuracy": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "symptoms": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "exact_accuracy": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "patient_id": {
+          "precision": 0.9919,
+          "recall": 0.1123,
+          "f1": 0.2018,
+          "exact_accuracy": 0.1123,
+          "gold_n": 1095,
+          "pred_n": 124
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "symptoms": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "gold_n": 0,
+          "pred_n": 0
+        },
+        "patient_id": {
+          "precision": 0.9919,
+          "recall": 0.1123,
+          "f1": 0.2018,
+          "gold_n": 1095,
+          "pred_n": 124
+        }
+      },
+      "latency": {
+        "mean_ms": 0.06,
+        "p50_ms": 0.05,
+        "p95_ms": 0.13,
+        "max_ms": 1.41
+      },
+      "error_analysis": {
+        "false_positives": [],
+        "false_negatives": [
+          {
+            "id": "COMBINED_0003",
+            "text": "C533，[患者]，H1C8BD5E7，[患者]西丁钠后主诉手指麻木，停药后好转。",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0005",
+            "text": "[患者]，H95B85C67，[患者]司酮后感皮肤瘙痒",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0007",
+            "text": "化疗后骨髓抑制",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0009",
+            "text": "C863，[患者]，5245，肌瘤剥除术后，肝素皮下注射",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0013",
+            "text": "C762，[患者]，3-13日晚口服盐酸坦索罗辛缓释胶囊后体温38.1-39.5，3-14日间体温正常",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0016",
+            "text": "C515[患者]培南后肝功能升高",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0017",
+            "text": "[患者]，H6F19E5A3，[患者]环素后出现全身散在红疹，左手肿胀，腰部红疹，予地米静推后缓解",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0025",
+            "text": "C853，[患者]，7734，盆腔炎，头孢西丁静滴过程中，全身寻麻疹，停药，先寻麻疹消退。",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0027",
+            "text": "РHEE541CB8，[患者]，霉菌性阴道炎用“酮康唑栓”后阴道内肿痛，停药后消失。",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0029",
+            "text": "C5 59，[患者]，H2C10A984\n[患者]镁后感头疼，呕吐，停药后好转。",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0030",
+            "text": "C6 65 H58001E34 [患者] 皮下注射低分子肝素后皮下淤青",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0038",
+            "text": "停药后血脂正常",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0041",
+            "text": "H1B941E86，[患者]雌二醇凝胶反复出现皮肤溃疡，停药好转",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0043",
+            "text": "c5  70[患者]，7725静滴阿米卡星后腹泻，双歧杆菌治疗后好转",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0044",
+            "text": "[患者]，HD5E69491，[患者]孕素后感脸部痤疮",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0047",
+            "text": "C855，[患者]，8586，宫颈CA，化疗后白细胞2.1",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0052",
+            "text": "C827 ，[患者]，8817，[患者]，出现全身过敏反应，予地米静推后好转",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0056",
+            "text": "[患者]，H45179555，[患者]环素后食管溃疡",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0058",
+            "text": "[患者]H2ACB4C3C[患者]孕素后增重5-6公斤",
+            "difficulty": "unknown",
+            "category": ""
+          },
+          {
+            "id": "COMBINED_0060",
+            "text": "[患者]H04DC107E[患者]细胞1.44，血小板91",
+            "difficulty": "unknown",
+            "category": ""
+          }
+        ],
+        "fp_count": 0,
+        "fn_count": 831
+      }
+    }
+  },
+  "bootstrap": {
+    "rules": {
+      "f1_ci": [
+        0.5397,
+        0.5928
+      ],
+      "precision_ci": [
+        1.0,
+        1.0
+      ],
+      "recall_ci": [
+        0.3696,
+        0.4213
+      ],
+      "difficulty_f1_ci": {
+        "unknown": [
+          0.5397,
+          0.5928
+        ]
+      },
+      "n_bootstrap": 1000,
+      "extraction_ci": {
+        "drug_name": [
+          0,
+          0
+        ],
+        "symptoms": [
+          0,
+          0
+        ]
+      },
+      "extraction_strict_ci": {
+        "drug_name": [
+          0,
+          0
+        ],
+        "symptoms": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "mcnemar": {},
+  "effect_sizes": [],
+  "subgroup_analysis": {
+    "rules": {
+      "其他": {
+        "recall": 0.3943,
+        "tp": 541,
+        "total": 1372
+      }
+    }
+  },
+  "efficiency": {}
+}

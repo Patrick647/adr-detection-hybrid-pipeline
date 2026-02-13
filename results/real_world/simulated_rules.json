@@ -1,0 +1,3858 @@
+{
+  "mode": "rules",
+  "model": "rules",
+  "prompt": "zero_shot",
+  "metrics": {
+    "detection": {
+      "overall": {
+        "precision": 0.9881,
+        "recall": 0.3971,
+        "f1": 0.5666,
+        "accuracy": 0.7178,
+        "sensitivity": 0.3971,
+        "specificity": 0.9959,
+        "npv": 0.6557,
+        "mcc": 0.503,
+        "tp": 83,
+        "fp": 1,
+        "tn": 240,
+        "fn": 126
+      },
+      "by_difficulty": {
+        "easy": {
+          "precision": 1.0,
+          "recall": 0.85,
+          "f1": 0.9189,
+          "accuracy": 0.9182,
+          "sensitivity": 0.85,
+          "specificity": 1.0,
+          "npv": 0.8475,
+          "mcc": 0.8487,
+          "tp": 51,
+          "fp": 0,
+          "tn": 50,
+          "fn": 9
+        },
+        "hard": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "accuracy": 0.6,
+          "sensitivity": 0.0,
+          "specificity": 0.9906,
+          "npv": 0.6034,
+          "mcc": -0.0612,
+          "tp": 0,
+          "fp": 1,
+          "tn": 105,
+          "fn": 69
+        },
+        "medium": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714,
+          "accuracy": 0.7091,
+          "sensitivity": 0.4,
+          "specificity": 1.0,
+          "npv": 0.6391,
+          "mcc": 0.5056,
+          "tp": 32,
+          "fp": 0,
+          "tn": 85,
+          "fn": 48
+        }
+      }
+    },
+    "extraction": {
+      "drug_name": {
+        "precision": 0.9292,
+        "recall": 0.7292,
+        "f1": 0.8171,
+        "exact_accuracy": 0.7153,
+        "gold_n": 144,
+        "pred_n": 113
+      },
+      "symptoms": {
+        "precision": 0.7365,
+        "recall": 0.6029,
+        "f1": 0.6631,
+        "exact_accuracy": 0.4755,
+        "gold_n": 204,
+        "pred_n": 167
+      },
+      "patient_id": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_accuracy": 1.0,
+        "gold_n": 101,
+        "pred_n": 101
+      }
+    },
+    "extraction_strict": {
+      "drug_name": {
+        "precision": 0.9115,
+        "recall": 0.7153,
+        "f1": 0.8016,
+        "gold_n": 144,
+        "pred_n": 113
+      },
+      "symptoms": {
+        "precision": 0.5808,
+        "recall": 0.4755,
+        "f1": 0.5229,
+        "gold_n": 204,
+        "pred_n": 167
+      },
+      "patient_id": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "gold_n": 101,
+        "pred_n": 101
+      }
+    },
+    "latency": {
+      "mean_ms": 0.07,
+      "p50_ms": 0.06,
+      "p95_ms": 0.11,
+      "max_ms": 0.77
+    },
+    "error_analysis": {
+      "false_positives": [
+        {
+          "id": "P150",
+          "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+          "difficulty": "hard",
+          "category": "替代方案讨论—非ADR"
+        }
+      ],
+      "false_negatives": [
+        {
+          "id": "P052",
+          "text": "王某某 用MTX后吐得厉害",
+          "difficulty": "medium",
+          "category": "缩写+口语化"
+        },
+        {
+          "id": "P057",
+          "text": "凯纷止痛效果还行就是胃有点不舒服",
+          "difficulty": "medium",
+          "category": "商品名+隐晦表达"
+        },
+        {
+          "id": "P058",
+          "text": "瑞白打后p2025102白细胞倒是升了但有点骨痛",
+          "difficulty": "medium",
+          "category": "商品名+混合信息"
+        },
+        {
+          "id": "P059",
+          "text": "爱乐维吃了胃难受想吐，换个时间吃会好吗",
+          "difficulty": "medium",
+          "category": "商品名+问句形式"
+        },
+        {
+          "id": "P060",
+          "text": "那个芬悦宁黄体酮吃了之后老是犯困",
+          "difficulty": "medium",
+          "category": "商品名+口语化"
+        },
+        {
+          "id": "P063",
+          "text": "安列克打了后患者说肚子痛拉稀",
+          "difficulty": "medium",
+          "category": "商品名+口语化"
+        },
+        {
+          "id": "P066",
+          "text": "硝夫太尔栓塞了之后阴道有灼热感",
+          "difficulty": "medium",
+          "category": "错别字+妇科"
+        },
+        {
+          "id": "P067",
+          "text": "辛复宁用后外阴那里刺痛肿",
+          "difficulty": "medium",
+          "category": "商品名+口语化"
+        },
+        {
+          "id": "P068",
+          "text": "P2025405用了苦渗凝胶后说下面痒",
+          "difficulty": "medium",
+          "category": "错别字+口语化"
+        },
+        {
+          "id": "P069",
+          "text": "满月乐刚放两天就出血了",
+          "difficulty": "medium",
+          "category": "错别字+妇科"
+        },
+        {
+          "id": "P074",
+          "text": "P2025607用了氟比洛芬酯后不但没止痛反而胃更痛了",
+          "difficulty": "medium",
+          "category": "疗效+ADR"
+        },
+        {
+          "id": "P078",
+          "text": "P2025809，刚挂完阿奇，说心慌胸闷",
+          "difficulty": "medium",
+          "category": "缩写+口语化"
+        },
+        {
+          "id": "P079",
+          "text": "桂枝茯苓胶囊和归脾合剂一起吃的，胃难受拉肚子",
+          "difficulty": "medium",
+          "category": "多中成药联用"
+        },
+        {
+          "id": "P080",
+          "text": "奥欣酮吃了后上午一直想吐",
+          "difficulty": "medium",
+          "category": "商品名+口语化"
+        },
+        {
+          "id": "P085",
+          "text": "用了安尔碘消毒后皮肤那一块红了还痒",
+          "difficulty": "medium",
+          "category": "消毒剂反应"
+        },
+        {
+          "id": "P086",
+          "text": "沙棘籽油栓用后阴道灼热不舒服",
+          "difficulty": "medium",
+          "category": "外用药+口语化"
+        },
+        {
+          "id": "P088",
+          "text": "P2026112两天前开始用HMG 今天说下腹胀痛",
+          "difficulty": "medium",
+          "category": "缩写+时间信息"
+        },
+        {
+          "id": "P089",
+          "text": "复方木尼孜其吃了后大便不成形一天三四次",
+          "difficulty": "medium",
+          "category": "少见药+口语化"
+        },
+        {
+          "id": "P093",
+          "text": "曲安奈德益康唑乳膏涂了之后那块皮肤更红了",
+          "difficulty": "medium",
+          "category": "外用药+口语化"
+        },
+        {
+          "id": "P096",
+          "text": "复方黄柏洗液用了后外面肿了痛",
+          "difficulty": "medium",
+          "category": "中药外用+口语化"
+        }
+      ],
+      "fp_count": 1,
+      "fn_count": 126
+    }
+  },
+  "predictions": [
+    {
+      "id": "P001",
+      "predicted_adr": true,
+      "predicted_drug": "头孢曲松",
+      "predicted_symptoms": "皮疹",
+      "predicted_patient_id": "2024001",
+      "latency_ms": 0.77
+    },
+    {
+      "id": "P002",
+      "predicted_adr": true,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "恶心、呕吐",
+      "predicted_patient_id": "2024102",
+      "latency_ms": 0.16
+    },
+    {
+      "id": "P003",
+      "predicted_adr": true,
+      "predicted_drug": "阿奇霉素",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "2024203",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P004",
+      "predicted_adr": true,
+      "predicted_drug": "紫杉醇",
+      "predicted_symptoms": "骨髓抑制、白细胞减少",
+      "predicted_patient_id": "2024304",
+      "latency_ms": 0.16
+    },
+    {
+      "id": "P005",
+      "predicted_adr": true,
+      "predicted_drug": "地屈孕酮",
+      "predicted_symptoms": "头晕、头痛",
+      "predicted_patient_id": "2024405",
+      "latency_ms": 0.14
+    },
+    {
+      "id": "P006",
+      "predicted_adr": true,
+      "predicted_drug": "依诺肝素",
+      "predicted_symptoms": "硬结",
+      "predicted_patient_id": "2024506",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P007",
+      "predicted_adr": true,
+      "predicted_drug": "奥硝唑",
+      "predicted_symptoms": "胃痛、胃部不适",
+      "predicted_patient_id": "2024607",
+      "latency_ms": 0.14
+    },
+    {
+      "id": "P008",
+      "predicted_adr": true,
+      "predicted_drug": "GnRH-a",
+      "predicted_symptoms": "潮热、盗汗",
+      "predicted_patient_id": "2024708",
+      "latency_ms": 0.14
+    },
+    {
+      "id": "P009",
+      "predicted_adr": true,
+      "predicted_drug": "曲普瑞林",
+      "predicted_symptoms": "乳房胀痛",
+      "predicted_patient_id": "2024809",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P010",
+      "predicted_adr": true,
+      "predicted_drug": "黄体酮软胶囊",
+      "predicted_symptoms": "头晕、嗜睡",
+      "predicted_patient_id": "2024910",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P011",
+      "predicted_adr": true,
+      "predicted_drug": "氟比洛芬酯",
+      "predicted_symptoms": "恶心、胃部不适",
+      "predicted_patient_id": "2025011",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P012",
+      "predicted_adr": true,
+      "predicted_drug": "戊酸雌二醇",
+      "predicted_symptoms": "水肿、乳胀",
+      "predicted_patient_id": "2025112",
+      "latency_ms": 0.23
+    },
+    {
+      "id": "P013",
+      "predicted_adr": true,
+      "predicted_drug": "头孢呋辛",
+      "predicted_symptoms": "皮疹、瘙痒、过敏",
+      "predicted_patient_id": "2025213",
+      "latency_ms": 0.17
+    },
+    {
+      "id": "P014",
+      "predicted_adr": true,
+      "predicted_drug": "米非司酮",
+      "predicted_symptoms": "腹痛、阴道出血",
+      "predicted_patient_id": "2025314",
+      "latency_ms": 0.15
+    },
+    {
+      "id": "P015",
+      "predicted_adr": true,
+      "predicted_drug": "多西环素",
+      "predicted_symptoms": "恶心、呕吐、食欲减退",
+      "predicted_patient_id": "2025415",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P016",
+      "predicted_adr": true,
+      "predicted_drug": "哌拉西林、舒巴坦",
+      "predicted_symptoms": "腹泻、便秘",
+      "predicted_patient_id": "2025516",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P017",
+      "predicted_adr": true,
+      "predicted_drug": "桂枝茯苓胶囊",
+      "predicted_symptoms": "腹痛、胃肠不适",
+      "predicted_patient_id": "2025617",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P018",
+      "predicted_adr": true,
+      "predicted_drug": "来曲唑",
+      "predicted_symptoms": "四肢酸胀、关节痛",
+      "predicted_patient_id": "2025718",
+      "latency_ms": 0.14
+    },
+    {
+      "id": "P019",
+      "predicted_adr": true,
+      "predicted_drug": "滋肾育胎丸",
+      "predicted_symptoms": "胃部胀痛、口干",
+      "predicted_patient_id": "2025819",
+      "latency_ms": 0.14
+    },
+    {
+      "id": "P020",
+      "predicted_adr": true,
+      "predicted_drug": "硫酸镁",
+      "predicted_symptoms": "发热、乏力",
+      "predicted_patient_id": "2025920",
+      "latency_ms": 0.12
+    },
+    {
+      "id": "P021",
+      "predicted_adr": true,
+      "predicted_drug": "顺铂",
+      "predicted_symptoms": "呕吐、白细胞减少、食欲减退",
+      "predicted_patient_id": "2026021",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P022",
+      "predicted_adr": true,
+      "predicted_drug": "卡前列甲酯栓",
+      "predicted_symptoms": "恶心、腹泻、腹痛",
+      "predicted_patient_id": "2026122",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P023",
+      "predicted_adr": true,
+      "predicted_drug": "亮丙瑞林",
+      "predicted_symptoms": "失眠、潮热、阴道干涩",
+      "predicted_patient_id": "2026223",
+      "latency_ms": 0.16
+    },
+    {
+      "id": "P024",
+      "predicted_adr": true,
+      "predicted_drug": "氨甲环酸",
+      "predicted_symptoms": "恶心、头痛",
+      "predicted_patient_id": "2026324",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P025",
+      "predicted_adr": true,
+      "predicted_drug": "保妇康栓",
+      "predicted_symptoms": "阴道灼热感、外阴刺痛",
+      "predicted_patient_id": "2026425",
+      "latency_ms": 0.16
+    },
+    {
+      "id": "P026",
+      "predicted_adr": true,
+      "predicted_drug": "复合维生素",
+      "predicted_symptoms": "恶心、胃肠道反应",
+      "predicted_patient_id": "2026526",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P027",
+      "predicted_adr": true,
+      "predicted_drug": "利可君",
+      "predicted_symptoms": "食欲减退",
+      "predicted_patient_id": "2026627",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P028",
+      "predicted_adr": true,
+      "predicted_drug": "地诺孕素",
+      "predicted_symptoms": "头痛、不规则出血",
+      "predicted_patient_id": "2026728",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P029",
+      "predicted_adr": true,
+      "predicted_drug": "琥珀酸亚铁",
+      "predicted_symptoms": "便秘、胃部不适",
+      "predicted_patient_id": "2026829",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P030",
+      "predicted_adr": true,
+      "predicted_drug": "硫酸羟氯喹",
+      "predicted_symptoms": "头晕、瘙痒",
+      "predicted_patient_id": "2026930",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P031",
+      "predicted_adr": true,
+      "predicted_drug": "炔雌醇环丙孕酮片",
+      "predicted_symptoms": "恶心、乳房胀痛、体重增加",
+      "predicted_patient_id": "2027031",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P032",
+      "predicted_adr": true,
+      "predicted_drug": "生血宝合剂",
+      "predicted_symptoms": "恶心、胃痛",
+      "predicted_patient_id": "2027132",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P033",
+      "predicted_adr": true,
+      "predicted_drug": "戈舍瑞林",
+      "predicted_symptoms": "潮热、水肿、乳胀",
+      "predicted_patient_id": "2027233",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P034",
+      "predicted_adr": true,
+      "predicted_drug": "头孢唑林钠",
+      "predicted_symptoms": "皮疹、呼吸困难",
+      "predicted_patient_id": "2027334",
+      "latency_ms": 0.09
+    },
+    {
+      "id": "P035",
+      "predicted_adr": true,
+      "predicted_drug": "溴隐亭",
+      "predicted_symptoms": "恶心、呕吐、头晕",
+      "predicted_patient_id": "2027435",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P036",
+      "predicted_adr": true,
+      "predicted_drug": "苦参凝胶",
+      "predicted_symptoms": "瘙痒、阴道烧灼感、外阴瘙痒",
+      "predicted_patient_id": "2027536",
+      "latency_ms": 0.16
+    },
+    {
+      "id": "P037",
+      "predicted_adr": true,
+      "predicted_drug": "定坤丹",
+      "predicted_symptoms": "腹泻、胃肠不适",
+      "predicted_patient_id": "2027637",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P038",
+      "predicted_adr": true,
+      "predicted_drug": "卡铂",
+      "predicted_symptoms": "血小板减少、贫血",
+      "predicted_patient_id": "2027738",
+      "latency_ms": 0.15
+    },
+    {
+      "id": "P039",
+      "predicted_adr": true,
+      "predicted_drug": "妇科千金片",
+      "predicted_symptoms": "腹泻、腹痛",
+      "predicted_patient_id": "2027839",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P040",
+      "predicted_adr": true,
+      "predicted_drug": "氨氯地平",
+      "predicted_symptoms": "头痛、水肿",
+      "predicted_patient_id": "2027940",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P041",
+      "predicted_adr": true,
+      "predicted_drug": "阿司匹林",
+      "predicted_symptoms": "恶心、胃痛",
+      "predicted_patient_id": "2028041",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P042",
+      "predicted_adr": true,
+      "predicted_drug": "银花泌炎灵片",
+      "predicted_symptoms": "腹泻、胃部不适",
+      "predicted_patient_id": "2028142",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P043",
+      "predicted_adr": true,
+      "predicted_drug": "重组人干扰素α-2b阴道泡腾片",
+      "predicted_symptoms": "阴道刺痛、外阴不适",
+      "predicted_patient_id": "2028243",
+      "latency_ms": 0.15
+    },
+    {
+      "id": "P044",
+      "predicted_adr": true,
+      "predicted_drug": "叶酸",
+      "predicted_symptoms": "恶心、胃不适",
+      "predicted_patient_id": "2028344",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P045",
+      "predicted_adr": true,
+      "predicted_drug": "健脾生血颗粒",
+      "predicted_symptoms": "便秘、腹痛",
+      "predicted_patient_id": "2028445",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P046",
+      "predicted_adr": true,
+      "predicted_drug": "头孢哌酮、舒巴坦",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "2028546",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P047",
+      "predicted_adr": true,
+      "predicted_drug": "左卡尼汀",
+      "predicted_symptoms": "恶心、胃部不适",
+      "predicted_patient_id": "2028647",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P048",
+      "predicted_adr": true,
+      "predicted_drug": "米索前列醇",
+      "predicted_symptoms": "腹泻、腹痛、发热",
+      "predicted_patient_id": "2028748",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P049",
+      "predicted_adr": true,
+      "predicted_drug": "奈达铂",
+      "predicted_symptoms": "恶心、呕吐、脱发",
+      "predicted_patient_id": "2028849",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P050",
+      "predicted_adr": true,
+      "predicted_drug": "烯丙雌醇",
+      "predicted_symptoms": "恶心、头晕、乳胀",
+      "predicted_patient_id": "2028950",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P051",
+      "predicted_adr": true,
+      "predicted_drug": "地屈孕酮片",
+      "predicted_symptoms": "头晕",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P052",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "吐得厉害",
+      "predicted_patient_id": "",
+      "latency_ms": 0.25
+    },
+    {
+      "id": "P053",
+      "predicted_adr": true,
+      "predicted_drug": "依诺肝素钠",
+      "predicted_symptoms": "硬结",
+      "predicted_patient_id": "2025001",
+      "latency_ms": 0.08
+    },
+    {
+      "id": "P054",
+      "predicted_adr": true,
+      "predicted_drug": "屈螺酮炔雌醇片",
+      "predicted_symptoms": "恶心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P055",
+      "predicted_adr": true,
+      "predicted_drug": "曲普瑞林",
+      "predicted_symptoms": "潮热",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P056",
+      "predicted_adr": true,
+      "predicted_drug": "左炔诺孕酮宫内缓释系统",
+      "predicted_symptoms": "不规则出血、月经紊乱",
+      "predicted_patient_id": "",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P057",
+      "predicted_adr": false,
+      "predicted_drug": "氟比洛芬酯",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P058",
+      "predicted_adr": false,
+      "predicted_drug": "重组人粒细胞刺激因子",
+      "predicted_symptoms": "p2025102白细胞倒是升了但有点骨痛",
+      "predicted_patient_id": "2025102",
+      "latency_ms": 0.08
+    },
+    {
+      "id": "P059",
+      "predicted_adr": false,
+      "predicted_drug": "复合维生素片",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P060",
+      "predicted_adr": false,
+      "predicted_drug": "黄体酮软胶囊",
+      "predicted_symptoms": "老是犯困",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P061",
+      "predicted_adr": true,
+      "predicted_drug": "炔雌醇环丙孕酮片",
+      "predicted_symptoms": "痤疮",
+      "predicted_patient_id": "",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P062",
+      "predicted_adr": true,
+      "predicted_drug": "GnRH-a",
+      "predicted_symptoms": "潮热",
+      "predicted_patient_id": "2025203",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P063",
+      "predicted_adr": false,
+      "predicted_drug": "卡前列素氨丁三醇注射液",
+      "predicted_symptoms": "患者说肚子痛拉稀",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P064",
+      "predicted_adr": true,
+      "predicted_drug": "头孢曲松钠",
+      "predicted_symptoms": "红疹、过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P065",
+      "predicted_adr": true,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "呕吐",
+      "predicted_patient_id": "2025304",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P066",
+      "predicted_adr": false,
+      "predicted_drug": "硝呋太尔",
+      "predicted_symptoms": "阴道有灼热感",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P067",
+      "predicted_adr": false,
+      "predicted_drug": "重组人干扰素α-2b阴道泡腾胶囊",
+      "predicted_symptoms": "外阴那里刺痛肿",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P068",
+      "predicted_adr": false,
+      "predicted_drug": "苦参凝胶",
+      "predicted_symptoms": "说下面痒",
+      "predicted_patient_id": "2025405",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P069",
+      "predicted_adr": false,
+      "predicted_drug": "左炔诺孕酮宫内缓释系统",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P070",
+      "predicted_adr": true,
+      "predicted_drug": "喹诺酮类",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P071",
+      "predicted_adr": true,
+      "predicted_drug": "屈螺酮炔雌醇片(II)",
+      "predicted_symptoms": "月经延迟",
+      "predicted_patient_id": "",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P072",
+      "predicted_adr": true,
+      "predicted_drug": "头孢呋辛",
+      "predicted_symptoms": "皮疹",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P073",
+      "predicted_adr": true,
+      "predicted_drug": "紫杉醇",
+      "predicted_symptoms": "手脚麻木、脱发",
+      "predicted_patient_id": "2025506",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P074",
+      "predicted_adr": false,
+      "predicted_drug": "氟比洛芬酯",
+      "predicted_symptoms": "不但没止痛反而胃更痛了",
+      "predicted_patient_id": "2025607",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P075",
+      "predicted_adr": true,
+      "predicted_drug": "奥硝唑、哌拉西林",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P076",
+      "predicted_adr": true,
+      "predicted_drug": "甲氨蝶呤、顺铂",
+      "predicted_symptoms": "恶心、呕吐、骨髓抑制",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P077",
+      "predicted_adr": true,
+      "predicted_drug": "地屈孕酮、阿司匹林",
+      "predicted_symptoms": "恶心、头晕",
+      "predicted_patient_id": "2025708",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P078",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "心慌、胸闷",
+      "predicted_patient_id": "2025809",
+      "latency_ms": 0.16
+    },
+    {
+      "id": "P079",
+      "predicted_adr": false,
+      "predicted_drug": "桂枝茯苓胶囊、归脾合剂",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P080",
+      "predicted_adr": false,
+      "predicted_drug": "地屈孕酮片",
+      "predicted_symptoms": "上午一直想吐",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P081",
+      "predicted_adr": true,
+      "predicted_drug": "头孢呋辛钠",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "P082",
+      "predicted_adr": true,
+      "predicted_drug": "GnRH-a",
+      "predicted_symptoms": "阴道干涩、月经紊乱、性欲减退",
+      "predicted_patient_id": "2025910",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P083",
+      "predicted_adr": true,
+      "predicted_drug": "GnRH-a",
+      "predicted_symptoms": "膝盖痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P084",
+      "predicted_adr": true,
+      "predicted_drug": "硫酸羟氯喹",
+      "predicted_symptoms": "转氨酶升高",
+      "predicted_patient_id": "2026011",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P085",
+      "predicted_adr": false,
+      "predicted_drug": "安尔碘",
+      "predicted_symptoms": "皮肤那一块红了还痒",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P086",
+      "predicted_adr": false,
+      "predicted_drug": "沙棘籽油栓",
+      "predicted_symptoms": "阴道灼热不舒服",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P087",
+      "predicted_adr": true,
+      "predicted_drug": "曲普瑞林",
+      "predicted_symptoms": "失眠、潮热、盗汗",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P088",
+      "predicted_adr": false,
+      "predicted_drug": "HMG",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2026112",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P089",
+      "predicted_adr": false,
+      "predicted_drug": "复方木尼孜其",
+      "predicted_symptoms": "大便不成形一天三四次",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P090",
+      "predicted_adr": true,
+      "predicted_drug": "地屈孕酮片、叶酸",
+      "predicted_symptoms": "血脂异常",
+      "predicted_patient_id": "2026213",
+      "latency_ms": 0.11
+    },
+    {
+      "id": "P091",
+      "predicted_adr": true,
+      "predicted_drug": "多糖铁复合物",
+      "predicted_symptoms": "便秘",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P092",
+      "predicted_adr": true,
+      "predicted_drug": "三维制霉素",
+      "predicted_symptoms": "外阴痒",
+      "predicted_patient_id": "",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P093",
+      "predicted_adr": false,
+      "predicted_drug": "曲安奈德益康唑乳膏",
+      "predicted_symptoms": "那块皮肤更红了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P094",
+      "predicted_adr": true,
+      "predicted_drug": "肝素",
+      "predicted_symptoms": "血栓",
+      "predicted_patient_id": "2026314",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "P095",
+      "predicted_adr": true,
+      "predicted_drug": "生化汤",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "2026415",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P096",
+      "predicted_adr": false,
+      "predicted_drug": "复方黄柏",
+      "predicted_symptoms": "外面肿了痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P097",
+      "predicted_adr": true,
+      "predicted_drug": "脂肪乳",
+      "predicted_symptoms": "心慌",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P098",
+      "predicted_adr": true,
+      "predicted_drug": "芒硝",
+      "predicted_symptoms": "瘙痒",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P099",
+      "predicted_adr": true,
+      "predicted_drug": "右旋糖酐铁",
+      "predicted_symptoms": "心慌、胸闷",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P100",
+      "predicted_adr": true,
+      "predicted_drug": "硫酸特布他林",
+      "predicted_symptoms": "心慌",
+      "predicted_patient_id": "2026516",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P101",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "不舒服 具体什么药不记得了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P102",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "觉得浑身没劲站不住",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P103",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P104",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "脸上冒痘的病人今天复查了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P105",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2026617",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P106",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P107",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P108",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "下面干涩不舒服 之前没这样",
+      "predicted_patient_id": "2026718",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P109",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "胃肠道反应",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P110",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P111",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P112",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "嘴巴里有金属味还头疼",
+      "predicted_patient_id": "2026819",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P113",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P114",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "心慌",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P115",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P116",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "硬结",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P117",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "白细胞减少",
+      "predicted_patient_id": "2026920",
+      "latency_ms": 0.08
+    },
+    {
+      "id": "P118",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "心慌",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P119",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "皮疹",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P120",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P121",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P122",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027021",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P123",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "血压掉到80/50了",
+      "predicted_patient_id": "2027122",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P124",
+      "predicted_adr": false,
+      "predicted_drug": "她说用了栓",
+      "predicted_symptoms": "分泌物变多了还有点血丝",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P125",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P126",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "状态很差 一直在吐",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P127",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "全身痒的 今天好点了 不用报了吧",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P128",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027223",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P129",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "骨髓抑制",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P130",
+      "predicted_adr": false,
+      "predicted_drug": "氨基酸",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P131",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P132",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P133",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "这些症状就没了 之前用的那个应该要报",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P134",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027324",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P135",
+      "predicted_adr": false,
+      "predicted_drug": "葡萄糖氯化钠",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P136",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "骨髓抑制",
+      "predicted_patient_id": "2027425",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P137",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P138",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "第三天疼痛评分还有6分 止痛药效果不好",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P139",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P140",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027526",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P141",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P142",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P143",
+      "predicted_adr": false,
+      "predicted_drug": "头孢呋辛、头孢曲松",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P144",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027627",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P145",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P146",
+      "predicted_adr": false,
+      "predicted_drug": "黄体酮",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P147",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P148",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P149",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "观察24小时",
+      "predicted_patient_id": "2027728",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P150",
+      "predicted_adr": true,
+      "predicted_drug": "紫杉醇",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N001",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "N002",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N003",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N004",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "N005",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N006",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N007",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N008",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N009",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N010",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "N011",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N012",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N013",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N014",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N015",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N016",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "科通知下周检查 大家准备一下",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N017",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N018",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N019",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N020",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N021",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N022",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N023",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N024",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N025",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N026",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N027",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "天了 太慢了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N028",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N029",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N030",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N031",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027829",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N032",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N033",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N034",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N035",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N036",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N037",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N038",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N039",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N040",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N041",
+      "predicted_adr": false,
+      "predicted_drug": "头孢曲松",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2027930",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N042",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N043",
+      "predicted_adr": false,
+      "predicted_drug": "地屈孕酮、黄体酮",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N044",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N045",
+      "predicted_adr": false,
+      "predicted_drug": "GnRH-a",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028031",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N046",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N047",
+      "predicted_adr": false,
+      "predicted_drug": "依诺肝素",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N048",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028132",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N049",
+      "predicted_adr": false,
+      "predicted_drug": "头孢曲松",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N050",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N051",
+      "predicted_adr": false,
+      "predicted_drug": "氨甲环酸",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N052",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028233",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N053",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N054",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N055",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恢复良好 引流量正常",
+      "predicted_patient_id": "2028334",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N056",
+      "predicted_adr": false,
+      "predicted_drug": "阿奇霉素",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N057",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N058",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028435",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N059",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N060",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N061",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028536",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N062",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N063",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N064",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028637",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N065",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N066",
+      "predicted_adr": false,
+      "predicted_drug": "保妇康栓",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N067",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "的病人要注意保暖",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N068",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028738",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N069",
+      "predicted_adr": false,
+      "predicted_drug": "地屈孕酮片",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N070",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "医嘱调整了 停掉口服的加了静脉的",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N071",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2028839",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N072",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N073",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N074",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "染 开抗生素吧",
+      "predicted_patient_id": "2028940",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N075",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "呕吐",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N076",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N077",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N078",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N079",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029041",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N080",
+      "predicted_adr": false,
+      "predicted_drug": "叶酸",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N081",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "如无异常可回病房",
+      "predicted_patient_id": "2029142",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N082",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N083",
+      "predicted_adr": false,
+      "predicted_drug": "奥硝唑、哌拉西林",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N084",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029243",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N085",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N086",
+      "predicted_adr": false,
+      "predicted_drug": "GnRH-a",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N087",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N088",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029344",
+      "latency_ms": 0.08
+    },
+    {
+      "id": "N089",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N090",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "面的改天做",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N091",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029445",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N092",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N093",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029546",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N094",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N095",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "镇痛泵效果好 疼痛评分2分",
+      "predicted_patient_id": "2029647",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N096",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N097",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029748",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N098",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N099",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2029849",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N100",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N101",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N102",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "头痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N103",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "恶心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N104",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "头晕",
+      "predicted_patient_id": "2029950",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N105",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "伤口有点红肿 正常炎症反应 不用担心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N106",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "皮疹、过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N107",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "呕吐",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N108",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "潮热、盗汗",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N109",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "染 不是药物热",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N110",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "皮疹",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N111",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "头晕",
+      "predicted_patient_id": "2030051",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N112",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N113",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "第一天有点低烧正常的 创面吸收热",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N114",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "心慌",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N115",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "贫血",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N116",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "失眠",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N117",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "乳腺结节",
+      "predicted_patient_id": "",
+      "latency_ms": 0.09
+    },
+    {
+      "id": "N118",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "瘙痒",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N119",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N120",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "体重增加",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N121",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "便秘",
+      "predicted_patient_id": "2030152",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N122",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "水肿",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N123",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "脱发",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N124",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "转氨酶升高",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N125",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N126",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "染后恢复期的正常波动",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N127",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "乏力",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N128",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "关节痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N129",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "胸闷",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N130",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "头痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N131",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "瘙痒、外阴瘙痒",
+      "predicted_patient_id": "2030253",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N132",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N133",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "尿频",
+      "predicted_patient_id": "",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "N134",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "降的",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N135",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "表现 子宫复旧过程",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N136",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "的正常反应 不用上报",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N137",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "乳房胀痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N138",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "嗜睡",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N139",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "盗汗",
+      "predicted_patient_id": "2030354",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N140",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "瘙痒",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N141",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N142",
+      "predicted_adr": false,
+      "predicted_drug": "肝素",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N143",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N144",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "痤疮",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N145",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N146",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N147",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N148",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "发热",
+      "predicted_patient_id": "2030455",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N149",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "的消化道反应",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N150",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "水肿、浮肿",
+      "predicted_patient_id": "",
+      "latency_ms": 0.09
+    },
+    {
+      "id": "P151",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "潮热",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P152",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心、头痛",
+      "predicted_patient_id": "2030501",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P153",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "注射的地方红肿疼",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P154",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "皮疹",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P155",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "头晕",
+      "predicted_patient_id": "2030602",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P156",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "肚子上一片青紫",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P157",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "心率加快 心脏彩超要复查",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P158",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "大便发黑 吓坏了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P159",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "便秘",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P160",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2030703",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P161",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "腿酸",
+      "predicted_patient_id": "",
+      "latency_ms": 0.09
+    },
+    {
+      "id": "P162",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "发热",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P163",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "小便变红了 是正常的吗",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P164",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2030804",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P165",
+      "predicted_adr": true,
+      "predicted_drug": "阿司匹林",
+      "predicted_symptoms": "胃痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P166",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "水肿",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P167",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "口干",
+      "predicted_patient_id": "",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "P168",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "发热",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P169",
+      "predicted_adr": false,
+      "predicted_drug": "百令胶囊",
+      "predicted_symptoms": "嗓子哑了 声音沙哑",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P170",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "恶心、呕吐、白细胞减少",
+      "predicted_patient_id": "2030905",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P171",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P172",
+      "predicted_adr": true,
+      "predicted_drug": "氧氟沙星",
+      "predicted_symptoms": "头晕",
+      "predicted_patient_id": "",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "P173",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "硬结",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P174",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2031006",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P175",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "头痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P176",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "低钾了 浑身没力气",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P177",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "拉肚子 一天好几次 受不了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P178",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "指甲变黑了 快掉了",
+      "predicted_patient_id": "2031107",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P179",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心、贫血",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P180",
+      "predicted_adr": false,
+      "predicted_drug": "醋酸甲地孕酮片",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P181",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "水肿",
+      "predicted_patient_id": "2031208",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P182",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P183",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P184",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2031309",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P185",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P186",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "红疹",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P187",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "全身骨头疼的",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P188",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2031410",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P189",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P190",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P191",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "甲功出问题了 TSH飙高",
+      "predicted_patient_id": "2031511",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P192",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P193",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "出现间质性肺炎的",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P194",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P195",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "突然说看东西重影",
+      "predicted_patient_id": "2031612",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P196",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P197",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "耳朵嗡嗡响 要不要报",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P198",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "了不同程度的周围神经病变",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P199",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "人变傻了 反应特别慢",
+      "predicted_patient_id": "2031713",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P200",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "关节肿了 跟治之前的病反而加重了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P201",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P202",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "出了带状疱疹",
+      "predicted_patient_id": "2031814",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P203",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P204",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "做噩梦 睡觉很不踏实",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P205",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2031915",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P206",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P207",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "用了镇痛泵的 一直在抓身上 浑身痒",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P208",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "嗜睡",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P209",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032016",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P210",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "P211",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "在家自己贴的膏药 贴的地方全起泡了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P212",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032117",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P213",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "觉得心跳快 问我要不要去急诊",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P214",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "皮肤变黄 眼睛也黄",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P215",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "白天迷迷糊糊的 差点摔了",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N151",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "30分钟 连吃14天休7天",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N152",
+      "predicted_adr": false,
+      "predicted_drug": "顺铂",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032218",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N153",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N154",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N155",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032319",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N156",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N157",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N158",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032420",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N159",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N160",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "多久",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N161",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N162",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032521",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N163",
+      "predicted_adr": false,
+      "predicted_drug": "顺铂",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N164",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N165",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N166",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032622",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N167",
+      "predicted_adr": false,
+      "predicted_drug": "甲氨蝶呤",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N168",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "吃 说明书怎么写的",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N169",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032723",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N170",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N171",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N172",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N173",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇、卡铂",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032824",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N174",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N175",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N176",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2032925",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N177",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N178",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N179",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "腹痛",
+      "predicted_patient_id": "2033026",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N180",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "呕吐",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N181",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "血小板减少",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N182",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "的",
+      "predicted_patient_id": "2033127",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N183",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "皮疹、过敏",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N184",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N185",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "性梗阻 输尿管结石",
+      "predicted_patient_id": "2033228",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N186",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "乳房胀痛",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N187",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "盗汗",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N188",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "染治疗",
+      "predicted_patient_id": "2033329",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N189",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N190",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "腹泻",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N191",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2033430",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N192",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N193",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N194",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2033531",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N195",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "染了 需要再次清创缝合",
+      "predicted_patient_id": "",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "N196",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "大出血2000ml 但这是胎盘残留导致的 跟用药无关",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N197",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2033632",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N198",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N199",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N200",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2033733",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N201",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "水肿",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N202",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N203",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2033834",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N204",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N205",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N206",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2033935",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N207",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "检测阳性 不是用药后的反应",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N208",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N209",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "2034036",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N210",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N211",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "血栓",
+      "predicted_patient_id": "2034137",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N212",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N213",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N214",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "呼吸困难",
+      "predicted_patient_id": "2034238",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N215",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "粘连性肠梗阻 不是药的副作用",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P216",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "恶心、腹泻",
+      "predicted_patient_id": "2034301",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P217",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "脱发、白细胞减少",
+      "predicted_patient_id": "2034402",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P218",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "胃痛",
+      "predicted_patient_id": "2034503",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P219",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "手脚麻木",
+      "predicted_patient_id": "2034604",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P220",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "潮热",
+      "predicted_patient_id": "2034705",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P221",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "视觉异常看东西发亮",
+      "predicted_patient_id": "2034806",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "P222",
+      "predicted_adr": true,
+      "predicted_drug": "氧氟沙星",
+      "predicted_symptoms": "头晕",
+      "predicted_patient_id": "2034907",
+      "latency_ms": 0.04
+    },
+    {
+      "id": "P223",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "嗜睡、体重增加",
+      "predicted_patient_id": "2035008",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P224",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "血小板减少",
+      "predicted_patient_id": "2035109",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "P225",
+      "predicted_adr": false,
+      "predicted_drug": "紫杉醇注射液",
+      "predicted_symptoms": "口腔溃疡色素沉着",
+      "predicted_patient_id": "2035210",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N216",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N217",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.07
+    },
+    {
+      "id": "N218",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N219",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N220",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N221",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N222",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N223",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N224",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    },
+    {
+      "id": "N225",
+      "predicted_adr": false,
+      "predicted_drug": "",
+      "predicted_symptoms": "",
+      "predicted_patient_id": "",
+      "latency_ms": 0.06
+    }
+  ]
+}

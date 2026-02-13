@@ -1,0 +1,303 @@
+{
+  "metrics": {
+    "rules": {
+      "detection": {
+        "overall": {
+          "precision": 0.9881,
+          "recall": 0.3971,
+          "f1": 0.5666,
+          "accuracy": 0.7178,
+          "sensitivity": 0.3971,
+          "specificity": 0.9959,
+          "npv": 0.6557,
+          "mcc": 0.503,
+          "tp": 83,
+          "fp": 1,
+          "tn": 240,
+          "fn": 126
+        },
+        "by_difficulty": {
+          "easy": {
+            "precision": 1.0,
+            "recall": 0.85,
+            "f1": 0.9189,
+            "accuracy": 0.9182,
+            "sensitivity": 0.85,
+            "specificity": 1.0,
+            "npv": 0.8475,
+            "mcc": 0.8487,
+            "tp": 51,
+            "fp": 0,
+            "tn": 50,
+            "fn": 9
+          },
+          "hard": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "accuracy": 0.6,
+            "sensitivity": 0.0,
+            "specificity": 0.9906,
+            "npv": 0.6034,
+            "mcc": -0.0612,
+            "tp": 0,
+            "fp": 1,
+            "tn": 105,
+            "fn": 69
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714,
+            "accuracy": 0.7091,
+            "sensitivity": 0.4,
+            "specificity": 1.0,
+            "npv": 0.6391,
+            "mcc": 0.5056,
+            "tp": 32,
+            "fp": 0,
+            "tn": 85,
+            "fn": 48
+          }
+        }
+      },
+      "extraction": {
+        "drug_name": {
+          "precision": 0.9292,
+          "recall": 0.7292,
+          "f1": 0.8171,
+          "exact_accuracy": 0.7153,
+          "gold_n": 144,
+          "pred_n": 113
+        },
+        "symptoms": {
+          "precision": 0.7365,
+          "recall": 0.6029,
+          "f1": 0.6631,
+          "exact_accuracy": 0.4755,
+          "gold_n": 204,
+          "pred_n": 167
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_accuracy": 1.0,
+          "gold_n": 101,
+          "pred_n": 101
+        }
+      },
+      "extraction_strict": {
+        "drug_name": {
+          "precision": 0.9115,
+          "recall": 0.7153,
+          "f1": 0.8016,
+          "gold_n": 144,
+          "pred_n": 113
+        },
+        "symptoms": {
+          "precision": 0.5808,
+          "recall": 0.4755,
+          "f1": 0.5229,
+          "gold_n": 204,
+          "pred_n": 167
+        },
+        "patient_id": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "gold_n": 101,
+          "pred_n": 101
+        }
+      },
+      "latency": {
+        "mean_ms": 0.07,
+        "p50_ms": 0.06,
+        "p95_ms": 0.11,
+        "max_ms": 0.77
+      },
+      "error_analysis": {
+        "false_positives": [
+          {
+            "id": "P150",
+            "text": "紫杉醇过敏的病人 可以考虑白蛋白结合型的 问问药师",
+            "difficulty": "hard",
+            "category": "替代方案讨论—非ADR"
+          }
+        ],
+        "false_negatives": [
+          {
+            "id": "P052",
+            "text": "王某某 用MTX后吐得厉害",
+            "difficulty": "medium",
+            "category": "缩写+口语化"
+          },
+          {
+            "id": "P057",
+            "text": "凯纷止痛效果还行就是胃有点不舒服",
+            "difficulty": "medium",
+            "category": "商品名+隐晦表达"
+          },
+          {
+            "id": "P058",
+            "text": "瑞白打后p2025102白细胞倒是升了但有点骨痛",
+            "difficulty": "medium",
+            "category": "商品名+混合信息"
+          },
+          {
+            "id": "P059",
+            "text": "爱乐维吃了胃难受想吐，换个时间吃会好吗",
+            "difficulty": "medium",
+            "category": "商品名+问句形式"
+          },
+          {
+            "id": "P060",
+            "text": "那个芬悦宁黄体酮吃了之后老是犯困",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P063",
+            "text": "安列克打了后患者说肚子痛拉稀",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P066",
+            "text": "硝夫太尔栓塞了之后阴道有灼热感",
+            "difficulty": "medium",
+            "category": "错别字+妇科"
+          },
+          {
+            "id": "P067",
+            "text": "辛复宁用后外阴那里刺痛肿",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P068",
+            "text": "P2025405用了苦渗凝胶后说下面痒",
+            "difficulty": "medium",
+            "category": "错别字+口语化"
+          },
+          {
+            "id": "P069",
+            "text": "满月乐刚放两天就出血了",
+            "difficulty": "medium",
+            "category": "错别字+妇科"
+          },
+          {
+            "id": "P074",
+            "text": "P2025607用了氟比洛芬酯后不但没止痛反而胃更痛了",
+            "difficulty": "medium",
+            "category": "疗效+ADR"
+          },
+          {
+            "id": "P078",
+            "text": "P2025809，刚挂完阿奇，说心慌胸闷",
+            "difficulty": "medium",
+            "category": "缩写+口语化"
+          },
+          {
+            "id": "P079",
+            "text": "桂枝茯苓胶囊和归脾合剂一起吃的，胃难受拉肚子",
+            "difficulty": "medium",
+            "category": "多中成药联用"
+          },
+          {
+            "id": "P080",
+            "text": "奥欣酮吃了后上午一直想吐",
+            "difficulty": "medium",
+            "category": "商品名+口语化"
+          },
+          {
+            "id": "P085",
+            "text": "用了安尔碘消毒后皮肤那一块红了还痒",
+            "difficulty": "medium",
+            "category": "消毒剂反应"
+          },
+          {
+            "id": "P086",
+            "text": "沙棘籽油栓用后阴道灼热不舒服",
+            "difficulty": "medium",
+            "category": "外用药+口语化"
+          },
+          {
+            "id": "P088",
+            "text": "P2026112两天前开始用HMG 今天说下腹胀痛",
+            "difficulty": "medium",
+            "category": "缩写+时间信息"
+          },
+          {
+            "id": "P089",
+            "text": "复方木尼孜其吃了后大便不成形一天三四次",
+            "difficulty": "medium",
+            "category": "少见药+口语化"
+          },
+          {
+            "id": "P093",
+            "text": "曲安奈德益康唑乳膏涂了之后那块皮肤更红了",
+            "difficulty": "medium",
+            "category": "外用药+口语化"
+          },
+          {
+            "id": "P096",
+            "text": "复方黄柏洗液用了后外面肿了痛",
+            "difficulty": "medium",
+            "category": "中药外用+口语化"
+          }
+        ],
+        "fp_count": 1,
+        "fn_count": 126
+      }
+    }
+  },
+  "bootstrap": {},
+  "mcnemar": {},
+  "effect_sizes": [],
+  "subgroup_analysis": {
+    "rules": {
+      "中药制剂": {
+        "recall": 0.6923,
+        "tp": 9,
+        "total": 13
+      },
+      "其他": {
+        "recall": 0.2093,
+        "tp": 18,
+        "total": 86
+      },
+      "化疗相关": {
+        "recall": 0.3333,
+        "tp": 8,
+        "total": 24
+      },
+      "妇产科用药": {
+        "recall": 0.7778,
+        "tp": 14,
+        "total": 18
+      },
+      "抗感染药": {
+        "recall": 0.625,
+        "tp": 5,
+        "total": 8
+      },
+      "激素类": {
+        "recall": 0.7778,
+        "tp": 7,
+        "total": 9
+      },
+      "营养/补充剂": {
+        "recall": 0.7778,
+        "tp": 7,
+        "total": 9
+      },
+      "表达变体": {
+        "recall": 0.3571,
+        "tp": 15,
+        "total": 42
+      }
+    }
+  },
+  "efficiency": {}
+}
